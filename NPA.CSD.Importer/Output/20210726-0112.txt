@@ -1,0 +1,6 @@
+STARTING: 2021/07/26 01:18:12
+FINISHED
+2021/07/26 01:18:12
+Stat Runner Starting
+Stat Runner Ready
+0000000	MAAA0000001:	Started

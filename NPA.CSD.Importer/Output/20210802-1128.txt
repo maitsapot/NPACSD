@@ -1,0 +1,14 @@
+STARTING: 2021/08/02 11:28:28
+Creating CRM Connection
+CRM Connection Established
+Initializing Supplier Commodity Group Repository
+2021/08/02 11:28:29
+Start Date: 0001/01/01 00:00:00
+End Date: 2021/08/02 11:28:30
+Fetching existing supplier commodity groups
+3581746 fetched in 00:05:09.0201984
+Fetching existing commodities
+79886 fetched in 00:00:02.0166692
+Fetching existing Suppliers
+981051 fetched in 00:01:35.1291652
+Fetching Supplier Commodity Groups from CSD Database

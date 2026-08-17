@@ -1,0 +1,6 @@
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\bin\Debug\NPA.CSD.Utilities.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\bin\Debug\NPA.CSD.Utilities.pdb
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\obj\Debug\NPA.CSD.Utilities.csproj.AssemblyReference.cache
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\obj\Debug\NPA.CSD.Utilities.csproj.CoreCompileInputs.cache
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\obj\Debug\NPA.CSD.Utilities.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Utilities\obj\Debug\NPA.CSD.Utilities.pdb

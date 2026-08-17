@@ -1,0 +1,10 @@
+STARTING: 2021/07/23 17:20:37
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/23 17:20:38
+Flatten enabled: True
+Fetching existing Suppliers
+Suppliers targeted: 303
+Flattend commodities fetched: 79886
+Getting existing supplier commodity groups

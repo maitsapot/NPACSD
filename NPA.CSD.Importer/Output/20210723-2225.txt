@@ -1,0 +1,137 @@
+STARTING: 2021/07/23 22:01:25
+Creating CRM Connection
+CRM Connection Established
+Initializing Account Repository
+2021/07/23 22:01:26
+Start Date: 2012/12/31 22:00:00
+End Date: 2021/07/23 22:01:26
+Government Type Lookups cached
+Country of Origin Lookups cached
+Id Type Lookups cached
+Business State Code Lookups cached
+Supplier Type Lookups cached
+Supplier Sub Type Lookups cached
+Fetching existing Suppliers
+Fetching Suppliers from CSD Database
+981234 Suppliers retrieved
+Mapping to local SupplierAccount objects
+Mapping to CRM Entities
+0/981234 mapped. 0 failed
+10000/981234 mapped. 0 failed
+20000/981234 mapped. 0 failed
+30000/981234 mapped. 0 failed
+40000/981234 mapped. 0 failed
+50000/981234 mapped. 0 failed
+60000/981234 mapped. 0 failed
+70000/981234 mapped. 0 failed
+80000/981234 mapped. 0 failed
+90000/981234 mapped. 0 failed
+100000/981234 mapped. 0 failed
+110000/981234 mapped. 0 failed
+120000/981234 mapped. 0 failed
+130000/981234 mapped. 0 failed
+140000/981234 mapped. 0 failed
+150000/981234 mapped. 0 failed
+160000/981234 mapped. 0 failed
+170000/981234 mapped. 0 failed
+180000/981234 mapped. 0 failed
+190000/981234 mapped. 0 failed
+200000/981234 mapped. 0 failed
+210000/981234 mapped. 0 failed
+220000/981234 mapped. 0 failed
+230000/981234 mapped. 0 failed
+240000/981234 mapped. 0 failed
+250000/981234 mapped. 0 failed
+260000/981234 mapped. 0 failed
+270000/981234 mapped. 0 failed
+280000/981234 mapped. 0 failed
+290000/981234 mapped. 0 failed
+300000/981234 mapped. 0 failed
+310000/981234 mapped. 0 failed
+320000/981234 mapped. 0 failed
+330000/981234 mapped. 0 failed
+340000/981234 mapped. 0 failed
+350000/981234 mapped. 0 failed
+360000/981234 mapped. 0 failed
+370000/981234 mapped. 0 failed
+380000/981234 mapped. 0 failed
+390000/981234 mapped. 0 failed
+400000/981234 mapped. 0 failed
+410000/981234 mapped. 0 failed
+420000/981234 mapped. 0 failed
+430000/981234 mapped. 0 failed
+440000/981234 mapped. 0 failed
+450000/981234 mapped. 0 failed
+460000/981234 mapped. 0 failed
+470000/981234 mapped. 0 failed
+480000/981234 mapped. 0 failed
+490000/981234 mapped. 0 failed
+500000/981234 mapped. 0 failed
+510000/981234 mapped. 0 failed
+520000/981234 mapped. 0 failed
+530000/981234 mapped. 0 failed
+540000/981234 mapped. 0 failed
+550000/981234 mapped. 0 failed
+560000/981234 mapped. 0 failed
+570000/981234 mapped. 0 failed
+580000/981234 mapped. 0 failed
+590000/981234 mapped. 0 failed
+600000/981234 mapped. 0 failed
+610000/981234 mapped. 0 failed
+620000/981234 mapped. 0 failed
+630000/981234 mapped. 0 failed
+640000/981234 mapped. 0 failed
+650000/981234 mapped. 0 failed
+660000/981234 mapped. 0 failed
+670000/981234 mapped. 0 failed
+680000/981234 mapped. 0 failed
+690000/981234 mapped. 0 failed
+700000/981234 mapped. 0 failed
+710000/981234 mapped. 0 failed
+720000/981234 mapped. 0 failed
+730000/981234 mapped. 0 failed
+740000/981234 mapped. 0 failed
+750000/981234 mapped. 0 failed
+760000/981234 mapped. 0 failed
+770000/981234 mapped. 0 failed
+780000/981234 mapped. 0 failed
+790000/981234 mapped. 0 failed
+800000/981234 mapped. 0 failed
+810000/981234 mapped. 0 failed
+820000/981234 mapped. 0 failed
+830000/981234 mapped. 0 failed
+840000/981234 mapped. 0 failed
+850000/981234 mapped. 0 failed
+860000/981234 mapped. 0 failed
+870000/981234 mapped. 0 failed
+880000/981234 mapped. 0 failed
+890000/981234 mapped. 0 failed
+900000/981234 mapped. 0 failed
+910000/981234 mapped. 0 failed
+920000/981234 mapped. 0 failed
+930000/981234 mapped. 0 failed
+940000/981234 mapped. 0 failed
+950000/981234 mapped. 0 failed
+960000/981234 mapped. 0 failed
+970000/981234 mapped. 0 failed
+980000/981234 mapped. 0 failed
+Filtered down to 981234 using dates
+989994 updates
+487 creations
+2021/07/23 22:17:35: Processing Insert Batches
+Insert On: True
+Batches completed 1
+2021/07/23 22:19:09: Processing Update Batches
+Update On: True
+Batches completed 1
+Batches completed 2
+Batches completed 3
+Batches completed 4
+Batches completed 5
+Batches completed 6
+Batches completed 7
+Batches completed 8
+Batches completed 9
+Batches completed 10
+Batches completed 11
+Batches completed 12

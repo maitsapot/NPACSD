@@ -1,0 +1,8 @@
+STARTING: 2021/07/23 21:35:48
+Creating CRM Connection
+CRM Connection Established
+Initializing Account Repository
+2021/07/23 21:35:48
+Start Date: 2012/12/31 22:00:00
+End Date: 2021/07/23 21:35:49
+Government Type Lookups cached

@@ -1,0 +1,7 @@
+STARTING: 2021/07/07 17:53:17
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/07 17:53:31
+Flatten enabled: True
+Fetching existing Suppliers

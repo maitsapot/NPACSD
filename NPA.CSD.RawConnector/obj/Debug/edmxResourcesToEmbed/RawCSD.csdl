@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CSDStgV2_SyncModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="CSDStgV2_SyncEntities" annotation:LazyLoadingEnabled="true">
+    <FunctionImport Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber" ReturnType="Collection(CSDStgV2_SyncModel.uspGetMDSupplierCommodityGroupItemsBySupplierNumber_Result)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierGroupItems" ReturnType="Collection(CSDStgV2_SyncModel.uspGetSupplierGroupItems_Result)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierGroupItemsCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierAddressCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierContactCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierGroupCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetSupplierOwnershipCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="uspGetDirectorGroupCount" ReturnType="Collection(Int32)">
+      <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+    </FunctionImport>
+  </EntityContainer>
+  <ComplexType Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber_Result">
+    <Property Type="String" Name="CommodityGroupIDCodePair" Nullable="false" MaxLength="256" />
+    <Property Type="String" Name="CommodityGroupID" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="UniqueRegistrationReferenceNumber" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="CommodityCode" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="CreatedDate" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="EditDate" Nullable="true" MaxLength="256" />
+    <Property Type="DateTime" Name="LastDateModified" Nullable="true" Precision="16" />
+    <Property Type="Int32" Name="CrmProcessed" Nullable="false" />
+  </ComplexType>
+  <ComplexType Name="uspGetSupplierGroupItems_Result">
+    <Property Type="String" Name="CommodityGroupIDCodePair" Nullable="false" MaxLength="256" />
+    <Property Type="String" Name="CommodityGroupID" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="UniqueRegistrationReferenceNumber" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="CommodityCode" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="CreatedDate" Nullable="true" MaxLength="256" />
+    <Property Type="String" Name="EditDate" Nullable="true" MaxLength="256" />
+    <Property Type="DateTime" Name="LastDateModified" Nullable="true" Precision="16" />
+    <Property Type="Int32" Name="CrmProcessed" Nullable="false" />
+    <Property Type="String" Name="XMLFileName" Nullable="true" MaxLength="50" />
+  </ComplexType>
+</Schema>

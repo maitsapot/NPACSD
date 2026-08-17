@@ -1,0 +1,2 @@
+Time                            Level           Category                        RecordId                        Message
+2021-08-06T10:48:07             Information     General                         Not Set                         Session Started

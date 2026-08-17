@@ -1,0 +1,7 @@
+STARTING: 2021/08/18 22:23:32
+Creating CRM Connection
+MESSAGE: One or more errors occurred.
+STACKTRACE:    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task.Wait(Int32 millisecondsTimeout, CancellationToken cancellationToken)
+   at System.Threading.Tasks.Task.Wait()
+   at NPA.CSD.Importer.Program.Main(String[] args) in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\Program.cs:line 31

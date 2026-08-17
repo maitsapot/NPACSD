@@ -1,0 +1,952 @@
+STARTING: 2021/08/06 10:48:07
+Creating CRM Connection
+CRM Connection Established
+Initializing Segment Repository
+2021/08/06 10:48:17
+Fetching existing Commodity Segments
+58 existing Commodity Segments found
+Fetching segments from CSD Database
+58 segments retrieved
+Mapping to local Segment objects
+Mapping to CRM Entities
+0/58 mapped. 0 failed
+1/58 mapped. 0 failed
+2/58 mapped. 0 failed
+3/58 mapped. 0 failed
+4/58 mapped. 0 failed
+5/58 mapped. 0 failed
+6/58 mapped. 0 failed
+7/58 mapped. 0 failed
+8/58 mapped. 0 failed
+9/58 mapped. 0 failed
+10/58 mapped. 0 failed
+11/58 mapped. 0 failed
+12/58 mapped. 0 failed
+13/58 mapped. 0 failed
+14/58 mapped. 0 failed
+15/58 mapped. 0 failed
+16/58 mapped. 0 failed
+17/58 mapped. 0 failed
+18/58 mapped. 0 failed
+19/58 mapped. 0 failed
+20/58 mapped. 0 failed
+21/58 mapped. 0 failed
+22/58 mapped. 0 failed
+23/58 mapped. 0 failed
+24/58 mapped. 0 failed
+25/58 mapped. 0 failed
+26/58 mapped. 0 failed
+27/58 mapped. 0 failed
+28/58 mapped. 0 failed
+29/58 mapped. 0 failed
+30/58 mapped. 0 failed
+31/58 mapped. 0 failed
+32/58 mapped. 0 failed
+33/58 mapped. 0 failed
+34/58 mapped. 0 failed
+35/58 mapped. 0 failed
+36/58 mapped. 0 failed
+37/58 mapped. 0 failed
+38/58 mapped. 0 failed
+39/58 mapped. 0 failed
+40/58 mapped. 0 failed
+41/58 mapped. 0 failed
+42/58 mapped. 0 failed
+43/58 mapped. 0 failed
+44/58 mapped. 0 failed
+45/58 mapped. 0 failed
+46/58 mapped. 0 failed
+47/58 mapped. 0 failed
+48/58 mapped. 0 failed
+49/58 mapped. 0 failed
+50/58 mapped. 0 failed
+51/58 mapped. 0 failed
+52/58 mapped. 0 failed
+53/58 mapped. 0 failed
+54/58 mapped. 0 failed
+55/58 mapped. 0 failed
+56/58 mapped. 0 failed
+57/58 mapped. 0 failed
+58 segments mapped successfully
+58 updates
+0 creations
+Running insert batches
+Running update batches
+Initializing Family Repository
+2021/08/06 10:48:53
+Fetching existing Commodity Families
+495 existing families found
+Fetching existing Commodity Segments
+58 existing Commodity Segments found
+Fetching commmodity classes from CSD Database
+495 commmodity classes retrieved
+Mapping to local Commodity Class objects
+Mapping to CRM Entities
+0/495 mapped. 0 failed
+495 updates
+0 creations
+Running insert batches
+Running update batches
+Initializign Commodity Class Repo
+2021/08/06 10:49:00
+5000 existing commodity classes found
+6313 existing commodity classes found
+Fetching existing Commodity Families
+495 existing families found
+Fetching commmodity classes from CSD Database
+6313 commmodity classes retrieved
+Mapping to local Commodity Class objects
+Mapping to CRM Entities
+0/6313 mapped. 0 failed
+6313 updates
+0 creations
+Running insert batches
+Running update batches
+Initializing Commodity Repository
+2021/08/06 10:49:10
+5000 existing commodities found
+10000 existing commodities found
+15000 existing commodities found
+20000 existing commodities found
+25000 existing commodities found
+30000 existing commodities found
+35000 existing commodities found
+40000 existing commodities found
+45000 existing commodities found
+50000 existing commodities found
+55000 existing commodities found
+60000 existing commodities found
+65000 existing commodities found
+70000 existing commodities found
+75000 existing commodities found
+79886 existing commodities found
+5000 existing commodity classes found
+6313 existing commodity classes found
+Fetching commodities from CSD Database
+79886 commodities retrieved
+Mapping to local Commodity objects
+Mapping to CRM Entities
+0/79886 mapped. 0 failed
+10000/79886 mapped. 0 failed
+20000/79886 mapped. 0 failed
+30000/79886 mapped. 0 failed
+40000/79886 mapped. 0 failed
+50000/79886 mapped. 0 failed
+60000/79886 mapped. 0 failed
+70000/79886 mapped. 0 failed
+Batching commodity inserts and updates
+Commodities turned into batches: 0
+Commodities turned into batches: 100
+Commodities turned into batches: 200
+Commodities turned into batches: 300
+Commodities turned into batches: 400
+Commodities turned into batches: 500
+Commodities turned into batches: 600
+Commodities turned into batches: 700
+Commodities turned into batches: 800
+Commodities turned into batches: 900
+Commodities turned into batches: 1000
+Commodities turned into batches: 1100
+Commodities turned into batches: 1200
+Commodities turned into batches: 1300
+Commodities turned into batches: 1400
+Commodities turned into batches: 1500
+Commodities turned into batches: 1600
+Commodities turned into batches: 1700
+Commodities turned into batches: 1800
+Commodities turned into batches: 1900
+Commodities turned into batches: 2000
+Commodities turned into batches: 2100
+Commodities turned into batches: 2200
+Commodities turned into batches: 2300
+Commodities turned into batches: 2400
+Commodities turned into batches: 2500
+Commodities turned into batches: 2600
+Commodities turned into batches: 2700
+Commodities turned into batches: 2800
+Commodities turned into batches: 2900
+Commodities turned into batches: 3000
+Commodities turned into batches: 3100
+Commodities turned into batches: 3200
+Commodities turned into batches: 3300
+Commodities turned into batches: 3400
+Commodities turned into batches: 3500
+Commodities turned into batches: 3600
+Commodities turned into batches: 3700
+Commodities turned into batches: 3800
+Commodities turned into batches: 3900
+Commodities turned into batches: 4000
+Commodities turned into batches: 4100
+Commodities turned into batches: 4200
+Commodities turned into batches: 4300
+Commodities turned into batches: 4400
+Commodities turned into batches: 4500
+Commodities turned into batches: 4600
+Commodities turned into batches: 4700
+Commodities turned into batches: 4800
+Commodities turned into batches: 4900
+Commodities turned into batches: 5000
+Commodities turned into batches: 5100
+Commodities turned into batches: 5200
+Commodities turned into batches: 5300
+Commodities turned into batches: 5400
+Commodities turned into batches: 5500
+Commodities turned into batches: 5600
+Commodities turned into batches: 5700
+Commodities turned into batches: 5800
+Commodities turned into batches: 5900
+Commodities turned into batches: 6000
+Commodities turned into batches: 6100
+Commodities turned into batches: 6200
+Commodities turned into batches: 6300
+Commodities turned into batches: 6400
+Commodities turned into batches: 6500
+Commodities turned into batches: 6600
+Commodities turned into batches: 6700
+Commodities turned into batches: 6800
+Commodities turned into batches: 6900
+Commodities turned into batches: 7000
+Commodities turned into batches: 7100
+Commodities turned into batches: 7200
+Commodities turned into batches: 7300
+Commodities turned into batches: 7400
+Commodities turned into batches: 7500
+Commodities turned into batches: 7600
+Commodities turned into batches: 7700
+Commodities turned into batches: 7800
+Commodities turned into batches: 7900
+Commodities turned into batches: 8000
+Commodities turned into batches: 8100
+Commodities turned into batches: 8200
+Commodities turned into batches: 8300
+Commodities turned into batches: 8400
+Commodities turned into batches: 8500
+Commodities turned into batches: 8600
+Commodities turned into batches: 8700
+Commodities turned into batches: 8800
+Commodities turned into batches: 8900
+Commodities turned into batches: 9000
+Commodities turned into batches: 9100
+Commodities turned into batches: 9200
+Commodities turned into batches: 9300
+Commodities turned into batches: 9400
+Commodities turned into batches: 9500
+Commodities turned into batches: 9600
+Commodities turned into batches: 9700
+Commodities turned into batches: 9800
+Commodities turned into batches: 9900
+Commodities turned into batches: 10000
+Commodities turned into batches: 10100
+Commodities turned into batches: 10200
+Commodities turned into batches: 10300
+Commodities turned into batches: 10400
+Commodities turned into batches: 10500
+Commodities turned into batches: 10600
+Commodities turned into batches: 10700
+Commodities turned into batches: 10800
+Commodities turned into batches: 10900
+Commodities turned into batches: 11000
+Commodities turned into batches: 11100
+Commodities turned into batches: 11200
+Commodities turned into batches: 11300
+Commodities turned into batches: 11400
+Commodities turned into batches: 11500
+Commodities turned into batches: 11600
+Commodities turned into batches: 11700
+Commodities turned into batches: 11800
+Commodities turned into batches: 11900
+Commodities turned into batches: 12000
+Commodities turned into batches: 12100
+Commodities turned into batches: 12200
+Commodities turned into batches: 12300
+Commodities turned into batches: 12400
+Commodities turned into batches: 12500
+Commodities turned into batches: 12600
+Commodities turned into batches: 12700
+Commodities turned into batches: 12800
+Commodities turned into batches: 12900
+Commodities turned into batches: 13000
+Commodities turned into batches: 13100
+Commodities turned into batches: 13200
+Commodities turned into batches: 13300
+Commodities turned into batches: 13400
+Commodities turned into batches: 13500
+Commodities turned into batches: 13600
+Commodities turned into batches: 13700
+Commodities turned into batches: 13800
+Commodities turned into batches: 13900
+Commodities turned into batches: 14000
+Commodities turned into batches: 14100
+Commodities turned into batches: 14200
+Commodities turned into batches: 14300
+Commodities turned into batches: 14400
+Commodities turned into batches: 14500
+Commodities turned into batches: 14600
+Commodities turned into batches: 14700
+Commodities turned into batches: 14800
+Commodities turned into batches: 14900
+Commodities turned into batches: 15000
+Commodities turned into batches: 15100
+Commodities turned into batches: 15200
+Commodities turned into batches: 15300
+Commodities turned into batches: 15400
+Commodities turned into batches: 15500
+Commodities turned into batches: 15600
+Commodities turned into batches: 15700
+Commodities turned into batches: 15800
+Commodities turned into batches: 15900
+Commodities turned into batches: 16000
+Commodities turned into batches: 16100
+Commodities turned into batches: 16200
+Commodities turned into batches: 16300
+Commodities turned into batches: 16400
+Commodities turned into batches: 16500
+Commodities turned into batches: 16600
+Commodities turned into batches: 16700
+Commodities turned into batches: 16800
+Commodities turned into batches: 16900
+Commodities turned into batches: 17000
+Commodities turned into batches: 17100
+Commodities turned into batches: 17200
+Commodities turned into batches: 17300
+Commodities turned into batches: 17400
+Commodities turned into batches: 17500
+Commodities turned into batches: 17600
+Commodities turned into batches: 17700
+Commodities turned into batches: 17800
+Commodities turned into batches: 17900
+Commodities turned into batches: 18000
+Commodities turned into batches: 18100
+Commodities turned into batches: 18200
+Commodities turned into batches: 18300
+Commodities turned into batches: 18400
+Commodities turned into batches: 18500
+Commodities turned into batches: 18600
+Commodities turned into batches: 18700
+Commodities turned into batches: 18800
+Commodities turned into batches: 18900
+Commodities turned into batches: 19000
+Commodities turned into batches: 19100
+Commodities turned into batches: 19200
+Commodities turned into batches: 19300
+Commodities turned into batches: 19400
+Commodities turned into batches: 19500
+Commodities turned into batches: 19600
+Commodities turned into batches: 19700
+Commodities turned into batches: 19800
+Commodities turned into batches: 19900
+Commodities turned into batches: 20000
+Commodities turned into batches: 20100
+Commodities turned into batches: 20200
+Commodities turned into batches: 20300
+Commodities turned into batches: 20400
+Commodities turned into batches: 20500
+Commodities turned into batches: 20600
+Commodities turned into batches: 20700
+Commodities turned into batches: 20800
+Commodities turned into batches: 20900
+Commodities turned into batches: 21000
+Commodities turned into batches: 21100
+Commodities turned into batches: 21200
+Commodities turned into batches: 21300
+Commodities turned into batches: 21400
+Commodities turned into batches: 21500
+Commodities turned into batches: 21600
+Commodities turned into batches: 21700
+Commodities turned into batches: 21800
+Commodities turned into batches: 21900
+Commodities turned into batches: 22000
+Commodities turned into batches: 22100
+Commodities turned into batches: 22200
+Commodities turned into batches: 22300
+Commodities turned into batches: 22400
+Commodities turned into batches: 22500
+Commodities turned into batches: 22600
+Commodities turned into batches: 22700
+Commodities turned into batches: 22800
+Commodities turned into batches: 22900
+Commodities turned into batches: 23000
+Commodities turned into batches: 23100
+Commodities turned into batches: 23200
+Commodities turned into batches: 23300
+Commodities turned into batches: 23400
+Commodities turned into batches: 23500
+Commodities turned into batches: 23600
+Commodities turned into batches: 23700
+Commodities turned into batches: 23800
+Commodities turned into batches: 23900
+Commodities turned into batches: 24000
+Commodities turned into batches: 24100
+Commodities turned into batches: 24200
+Commodities turned into batches: 24300
+Commodities turned into batches: 24400
+Commodities turned into batches: 24500
+Commodities turned into batches: 24600
+Commodities turned into batches: 24700
+Commodities turned into batches: 24800
+Commodities turned into batches: 24900
+Commodities turned into batches: 25000
+Commodities turned into batches: 25100
+Commodities turned into batches: 25200
+Commodities turned into batches: 25300
+Commodities turned into batches: 25400
+Commodities turned into batches: 25500
+Commodities turned into batches: 25600
+Commodities turned into batches: 25700
+Commodities turned into batches: 25800
+Commodities turned into batches: 25900
+Commodities turned into batches: 26000
+Commodities turned into batches: 26100
+Commodities turned into batches: 26200
+Commodities turned into batches: 26300
+Commodities turned into batches: 26400
+Commodities turned into batches: 26500
+Commodities turned into batches: 26600
+Commodities turned into batches: 26700
+Commodities turned into batches: 26800
+Commodities turned into batches: 26900
+Commodities turned into batches: 27000
+Commodities turned into batches: 27100
+Commodities turned into batches: 27200
+Commodities turned into batches: 27300
+Commodities turned into batches: 27400
+Commodities turned into batches: 27500
+Commodities turned into batches: 27600
+Commodities turned into batches: 27700
+Commodities turned into batches: 27800
+Commodities turned into batches: 27900
+Commodities turned into batches: 28000
+Commodities turned into batches: 28100
+Commodities turned into batches: 28200
+Commodities turned into batches: 28300
+Commodities turned into batches: 28400
+Commodities turned into batches: 28500
+Commodities turned into batches: 28600
+Commodities turned into batches: 28700
+Commodities turned into batches: 28800
+Commodities turned into batches: 28900
+Commodities turned into batches: 29000
+Commodities turned into batches: 29100
+Commodities turned into batches: 29200
+Commodities turned into batches: 29300
+Commodities turned into batches: 29400
+Commodities turned into batches: 29500
+Commodities turned into batches: 29600
+Commodities turned into batches: 29700
+Commodities turned into batches: 29800
+Commodities turned into batches: 29900
+Commodities turned into batches: 30000
+Commodities turned into batches: 30100
+Commodities turned into batches: 30200
+Commodities turned into batches: 30300
+Commodities turned into batches: 30400
+Commodities turned into batches: 30500
+Commodities turned into batches: 30600
+Commodities turned into batches: 30700
+Commodities turned into batches: 30800
+Commodities turned into batches: 30900
+Commodities turned into batches: 31000
+Commodities turned into batches: 31100
+Commodities turned into batches: 31200
+Commodities turned into batches: 31300
+Commodities turned into batches: 31400
+Commodities turned into batches: 31500
+Commodities turned into batches: 31600
+Commodities turned into batches: 31700
+Commodities turned into batches: 31800
+Commodities turned into batches: 31900
+Commodities turned into batches: 32000
+Commodities turned into batches: 32100
+Commodities turned into batches: 32200
+Commodities turned into batches: 32300
+Commodities turned into batches: 32400
+Commodities turned into batches: 32500
+Commodities turned into batches: 32600
+Commodities turned into batches: 32700
+Commodities turned into batches: 32800
+Commodities turned into batches: 32900
+Commodities turned into batches: 33000
+Commodities turned into batches: 33100
+Commodities turned into batches: 33200
+Commodities turned into batches: 33300
+Commodities turned into batches: 33400
+Commodities turned into batches: 33500
+Commodities turned into batches: 33600
+Commodities turned into batches: 33700
+Commodities turned into batches: 33800
+Commodities turned into batches: 33900
+Commodities turned into batches: 34000
+Commodities turned into batches: 34100
+Commodities turned into batches: 34200
+Commodities turned into batches: 34300
+Commodities turned into batches: 34400
+Commodities turned into batches: 34500
+Commodities turned into batches: 34600
+Commodities turned into batches: 34700
+Commodities turned into batches: 34800
+Commodities turned into batches: 34900
+Commodities turned into batches: 35000
+Commodities turned into batches: 35100
+Commodities turned into batches: 35200
+Commodities turned into batches: 35300
+Commodities turned into batches: 35400
+Commodities turned into batches: 35500
+Commodities turned into batches: 35600
+Commodities turned into batches: 35700
+Commodities turned into batches: 35800
+Commodities turned into batches: 35900
+Commodities turned into batches: 36000
+Commodities turned into batches: 36100
+Commodities turned into batches: 36200
+Commodities turned into batches: 36300
+Commodities turned into batches: 36400
+Commodities turned into batches: 36500
+Commodities turned into batches: 36600
+Commodities turned into batches: 36700
+Commodities turned into batches: 36800
+Commodities turned into batches: 36900
+Commodities turned into batches: 37000
+Commodities turned into batches: 37100
+Commodities turned into batches: 37200
+Commodities turned into batches: 37300
+Commodities turned into batches: 37400
+Commodities turned into batches: 37500
+Commodities turned into batches: 37600
+Commodities turned into batches: 37700
+Commodities turned into batches: 37800
+Commodities turned into batches: 37900
+Commodities turned into batches: 38000
+Commodities turned into batches: 38100
+Commodities turned into batches: 38200
+Commodities turned into batches: 38300
+Commodities turned into batches: 38400
+Commodities turned into batches: 38500
+Commodities turned into batches: 38600
+Commodities turned into batches: 38700
+Commodities turned into batches: 38800
+Commodities turned into batches: 38900
+Commodities turned into batches: 39000
+Commodities turned into batches: 39100
+Commodities turned into batches: 39200
+Commodities turned into batches: 39300
+Commodities turned into batches: 39400
+Commodities turned into batches: 39500
+Commodities turned into batches: 39600
+Commodities turned into batches: 39700
+Commodities turned into batches: 39800
+Commodities turned into batches: 39900
+Commodities turned into batches: 40000
+Commodities turned into batches: 40100
+Commodities turned into batches: 40200
+Commodities turned into batches: 40300
+Commodities turned into batches: 40400
+Commodities turned into batches: 40500
+Commodities turned into batches: 40600
+Commodities turned into batches: 40700
+Commodities turned into batches: 40800
+Commodities turned into batches: 40900
+Commodities turned into batches: 41000
+Commodities turned into batches: 41100
+Commodities turned into batches: 41200
+Commodities turned into batches: 41300
+Commodities turned into batches: 41400
+Commodities turned into batches: 41500
+Commodities turned into batches: 41600
+Commodities turned into batches: 41700
+Commodities turned into batches: 41800
+Commodities turned into batches: 41900
+Commodities turned into batches: 42000
+Commodities turned into batches: 42100
+Commodities turned into batches: 42200
+Commodities turned into batches: 42300
+Commodities turned into batches: 42400
+Commodities turned into batches: 42500
+Commodities turned into batches: 42600
+Commodities turned into batches: 42700
+Commodities turned into batches: 42800
+Commodities turned into batches: 42900
+Commodities turned into batches: 43000
+Commodities turned into batches: 43100
+Commodities turned into batches: 43200
+Commodities turned into batches: 43300
+Commodities turned into batches: 43400
+Commodities turned into batches: 43500
+Commodities turned into batches: 43600
+Commodities turned into batches: 43700
+Commodities turned into batches: 43800
+Commodities turned into batches: 43900
+Commodities turned into batches: 44000
+Commodities turned into batches: 44100
+Commodities turned into batches: 44200
+Commodities turned into batches: 44300
+Commodities turned into batches: 44400
+Commodities turned into batches: 44500
+Commodities turned into batches: 44600
+Commodities turned into batches: 44700
+Commodities turned into batches: 44800
+Commodities turned into batches: 44900
+Commodities turned into batches: 45000
+Commodities turned into batches: 45100
+Commodities turned into batches: 45200
+Commodities turned into batches: 45300
+Commodities turned into batches: 45400
+Commodities turned into batches: 45500
+Commodities turned into batches: 45600
+Commodities turned into batches: 45700
+Commodities turned into batches: 45800
+Commodities turned into batches: 45900
+Commodities turned into batches: 46000
+Commodities turned into batches: 46100
+Commodities turned into batches: 46200
+Commodities turned into batches: 46300
+Commodities turned into batches: 46400
+Commodities turned into batches: 46500
+Commodities turned into batches: 46600
+Commodities turned into batches: 46700
+Commodities turned into batches: 46800
+Commodities turned into batches: 46900
+Commodities turned into batches: 47000
+Commodities turned into batches: 47100
+Commodities turned into batches: 47200
+Commodities turned into batches: 47300
+Commodities turned into batches: 47400
+Commodities turned into batches: 47500
+Commodities turned into batches: 47600
+Commodities turned into batches: 47700
+Commodities turned into batches: 47800
+Commodities turned into batches: 47900
+Commodities turned into batches: 48000
+Commodities turned into batches: 48100
+Commodities turned into batches: 48200
+Commodities turned into batches: 48300
+Commodities turned into batches: 48400
+Commodities turned into batches: 48500
+Commodities turned into batches: 48600
+Commodities turned into batches: 48700
+Commodities turned into batches: 48800
+Commodities turned into batches: 48900
+Commodities turned into batches: 49000
+Commodities turned into batches: 49100
+Commodities turned into batches: 49200
+Commodities turned into batches: 49300
+Commodities turned into batches: 49400
+Commodities turned into batches: 49500
+Commodities turned into batches: 49600
+Commodities turned into batches: 49700
+Commodities turned into batches: 49800
+Commodities turned into batches: 49900
+Commodities turned into batches: 50000
+Commodities turned into batches: 50100
+Commodities turned into batches: 50200
+Commodities turned into batches: 50300
+Commodities turned into batches: 50400
+Commodities turned into batches: 50500
+Commodities turned into batches: 50600
+Commodities turned into batches: 50700
+Commodities turned into batches: 50800
+Commodities turned into batches: 50900
+Commodities turned into batches: 51000
+Commodities turned into batches: 51100
+Commodities turned into batches: 51200
+Commodities turned into batches: 51300
+Commodities turned into batches: 51400
+Commodities turned into batches: 51500
+Commodities turned into batches: 51600
+Commodities turned into batches: 51700
+Commodities turned into batches: 51800
+Commodities turned into batches: 51900
+Commodities turned into batches: 52000
+Commodities turned into batches: 52100
+Commodities turned into batches: 52200
+Commodities turned into batches: 52300
+Commodities turned into batches: 52400
+Commodities turned into batches: 52500
+Commodities turned into batches: 52600
+Commodities turned into batches: 52700
+Commodities turned into batches: 52800
+Commodities turned into batches: 52900
+Commodities turned into batches: 53000
+Commodities turned into batches: 53100
+Commodities turned into batches: 53200
+Commodities turned into batches: 53300
+Commodities turned into batches: 53400
+Commodities turned into batches: 53500
+Commodities turned into batches: 53600
+Commodities turned into batches: 53700
+Commodities turned into batches: 53800
+Commodities turned into batches: 53900
+Commodities turned into batches: 54000
+Commodities turned into batches: 54100
+Commodities turned into batches: 54200
+Commodities turned into batches: 54300
+Commodities turned into batches: 54400
+Commodities turned into batches: 54500
+Commodities turned into batches: 54600
+Commodities turned into batches: 54700
+Commodities turned into batches: 54800
+Commodities turned into batches: 54900
+Commodities turned into batches: 55000
+Commodities turned into batches: 55100
+Commodities turned into batches: 55200
+Commodities turned into batches: 55300
+Commodities turned into batches: 55400
+Commodities turned into batches: 55500
+Commodities turned into batches: 55600
+Commodities turned into batches: 55700
+Commodities turned into batches: 55800
+Commodities turned into batches: 55900
+Commodities turned into batches: 56000
+Commodities turned into batches: 56100
+Commodities turned into batches: 56200
+Commodities turned into batches: 56300
+Commodities turned into batches: 56400
+Commodities turned into batches: 56500
+Commodities turned into batches: 56600
+Commodities turned into batches: 56700
+Commodities turned into batches: 56800
+Commodities turned into batches: 56900
+Commodities turned into batches: 57000
+Commodities turned into batches: 57100
+Commodities turned into batches: 57200
+Commodities turned into batches: 57300
+Commodities turned into batches: 57400
+Commodities turned into batches: 57500
+Commodities turned into batches: 57600
+Commodities turned into batches: 57700
+Commodities turned into batches: 57800
+Commodities turned into batches: 57900
+Commodities turned into batches: 58000
+Commodities turned into batches: 58100
+Commodities turned into batches: 58200
+Commodities turned into batches: 58300
+Commodities turned into batches: 58400
+Commodities turned into batches: 58500
+Commodities turned into batches: 58600
+Commodities turned into batches: 58700
+Commodities turned into batches: 58800
+Commodities turned into batches: 58900
+Commodities turned into batches: 59000
+Commodities turned into batches: 59100
+Commodities turned into batches: 59200
+Commodities turned into batches: 59300
+Commodities turned into batches: 59400
+Commodities turned into batches: 59500
+Commodities turned into batches: 59600
+Commodities turned into batches: 59700
+Commodities turned into batches: 59800
+Commodities turned into batches: 59900
+Commodities turned into batches: 60000
+Commodities turned into batches: 60100
+Commodities turned into batches: 60200
+Commodities turned into batches: 60300
+Commodities turned into batches: 60400
+Commodities turned into batches: 60500
+Commodities turned into batches: 60600
+Commodities turned into batches: 60700
+Commodities turned into batches: 60800
+Commodities turned into batches: 60900
+Commodities turned into batches: 61000
+Commodities turned into batches: 61100
+Commodities turned into batches: 61200
+Commodities turned into batches: 61300
+Commodities turned into batches: 61400
+Commodities turned into batches: 61500
+Commodities turned into batches: 61600
+Commodities turned into batches: 61700
+Commodities turned into batches: 61800
+Commodities turned into batches: 61900
+Commodities turned into batches: 62000
+Commodities turned into batches: 62100
+Commodities turned into batches: 62200
+Commodities turned into batches: 62300
+Commodities turned into batches: 62400
+Commodities turned into batches: 62500
+Commodities turned into batches: 62600
+Commodities turned into batches: 62700
+Commodities turned into batches: 62800
+Commodities turned into batches: 62900
+Commodities turned into batches: 63000
+Commodities turned into batches: 63100
+Commodities turned into batches: 63200
+Commodities turned into batches: 63300
+Commodities turned into batches: 63400
+Commodities turned into batches: 63500
+Commodities turned into batches: 63600
+Commodities turned into batches: 63700
+Commodities turned into batches: 63800
+Commodities turned into batches: 63900
+Commodities turned into batches: 64000
+Commodities turned into batches: 64100
+Commodities turned into batches: 64200
+Commodities turned into batches: 64300
+Commodities turned into batches: 64400
+Commodities turned into batches: 64500
+Commodities turned into batches: 64600
+Commodities turned into batches: 64700
+Commodities turned into batches: 64800
+Commodities turned into batches: 64900
+Commodities turned into batches: 65000
+Commodities turned into batches: 65100
+Commodities turned into batches: 65200
+Commodities turned into batches: 65300
+Commodities turned into batches: 65400
+Commodities turned into batches: 65500
+Commodities turned into batches: 65600
+Commodities turned into batches: 65700
+Commodities turned into batches: 65800
+Commodities turned into batches: 65900
+Commodities turned into batches: 66000
+Commodities turned into batches: 66100
+Commodities turned into batches: 66200
+Commodities turned into batches: 66300
+Commodities turned into batches: 66400
+Commodities turned into batches: 66500
+Commodities turned into batches: 66600
+Commodities turned into batches: 66700
+Commodities turned into batches: 66800
+Commodities turned into batches: 66900
+Commodities turned into batches: 67000
+Commodities turned into batches: 67100
+Commodities turned into batches: 67200
+Commodities turned into batches: 67300
+Commodities turned into batches: 67400
+Commodities turned into batches: 67500
+Commodities turned into batches: 67600
+Commodities turned into batches: 67700
+Commodities turned into batches: 67800
+Commodities turned into batches: 67900
+Commodities turned into batches: 68000
+Commodities turned into batches: 68100
+Commodities turned into batches: 68200
+Commodities turned into batches: 68300
+Commodities turned into batches: 68400
+Commodities turned into batches: 68500
+Commodities turned into batches: 68600
+Commodities turned into batches: 68700
+Commodities turned into batches: 68800
+Commodities turned into batches: 68900
+Commodities turned into batches: 69000
+Commodities turned into batches: 69100
+Commodities turned into batches: 69200
+Commodities turned into batches: 69300
+Commodities turned into batches: 69400
+Commodities turned into batches: 69500
+Commodities turned into batches: 69600
+Commodities turned into batches: 69700
+Commodities turned into batches: 69800
+Commodities turned into batches: 69900
+Commodities turned into batches: 70000
+Commodities turned into batches: 70100
+Commodities turned into batches: 70200
+Commodities turned into batches: 70300
+Commodities turned into batches: 70400
+Commodities turned into batches: 70500
+Commodities turned into batches: 70600
+Commodities turned into batches: 70700
+Commodities turned into batches: 70800
+Commodities turned into batches: 70900
+Commodities turned into batches: 71000
+Commodities turned into batches: 71100
+Commodities turned into batches: 71200
+Commodities turned into batches: 71300
+Commodities turned into batches: 71400
+Commodities turned into batches: 71500
+Commodities turned into batches: 71600
+Commodities turned into batches: 71700
+Commodities turned into batches: 71800
+Commodities turned into batches: 71900
+Commodities turned into batches: 72000
+Commodities turned into batches: 72100
+Commodities turned into batches: 72200
+Commodities turned into batches: 72300
+Commodities turned into batches: 72400
+Commodities turned into batches: 72500
+Commodities turned into batches: 72600
+Commodities turned into batches: 72700
+Commodities turned into batches: 72800
+Commodities turned into batches: 72900
+Commodities turned into batches: 73000
+Commodities turned into batches: 73100
+Commodities turned into batches: 73200
+Commodities turned into batches: 73300
+Commodities turned into batches: 73400
+Commodities turned into batches: 73500
+Commodities turned into batches: 73600
+Commodities turned into batches: 73700
+Commodities turned into batches: 73800
+Commodities turned into batches: 73900
+Commodities turned into batches: 74000
+Commodities turned into batches: 74100
+Commodities turned into batches: 74200
+Commodities turned into batches: 74300
+Commodities turned into batches: 74400
+Commodities turned into batches: 74500
+Commodities turned into batches: 74600
+Commodities turned into batches: 74700
+Commodities turned into batches: 74800
+Commodities turned into batches: 74900
+Commodities turned into batches: 75000
+Commodities turned into batches: 75100
+Commodities turned into batches: 75200
+Commodities turned into batches: 75300
+Commodities turned into batches: 75400
+Commodities turned into batches: 75500
+Commodities turned into batches: 75600
+Commodities turned into batches: 75700
+Commodities turned into batches: 75800
+Commodities turned into batches: 75900
+Commodities turned into batches: 76000
+Commodities turned into batches: 76100
+Commodities turned into batches: 76200
+Commodities turned into batches: 76300
+Commodities turned into batches: 76400
+Commodities turned into batches: 76500
+Commodities turned into batches: 76600
+Commodities turned into batches: 76700
+Commodities turned into batches: 76800
+Commodities turned into batches: 76900
+Commodities turned into batches: 77000
+Commodities turned into batches: 77100
+Commodities turned into batches: 77200
+Commodities turned into batches: 77300
+Commodities turned into batches: 77400
+Commodities turned into batches: 77500
+Commodities turned into batches: 77600
+Commodities turned into batches: 77700
+Commodities turned into batches: 77800
+Commodities turned into batches: 77900
+Commodities turned into batches: 78000
+Commodities turned into batches: 78100
+Commodities turned into batches: 78200
+Commodities turned into batches: 78300
+Commodities turned into batches: 78400
+Commodities turned into batches: 78500
+Commodities turned into batches: 78600
+Commodities turned into batches: 78700
+Commodities turned into batches: 78800
+Commodities turned into batches: 78900
+Commodities turned into batches: 79000
+Commodities turned into batches: 79100
+Commodities turned into batches: 79200
+Commodities turned into batches: 79300
+Commodities turned into batches: 79400
+Commodities turned into batches: 79500
+Commodities turned into batches: 79600
+Commodities turned into batches: 79700
+Commodities turned into batches: 79800
+79886 updates
+0 creations
+Running insert batches
+Running update batches
+Initializing Account Repository
+2021/08/06 10:50:09
+Start Date: 2021/08/05 10:50:09
+End Date: 2021/08/06 10:50:09
+Government Type Lookups cached
+Country of Origin Lookups cached
+Id Type Lookups cached
+Business State Code Lookups cached
+Supplier Type Lookups cached
+Supplier Sub Type Lookups cached
+Fetching existing Suppliers
+Fetching Suppliers from CSD Database

@@ -1,0 +1,555 @@
+STARTING: 2021/07/24 02:04:20
+FINISHED
+2021/07/24 02:04:20
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/24 02:04:22
+Flatten enabled: True
+Fetching existing Suppliers
+Suppliers targeted: 267
+Flattend commodities fetched: 79886
+Getting existing supplier commodity groups
+Commodity Groups extracted: 3549362
+Commodity Groups cached: 3549362
+Starting overall batch 267-0
+Starting overall batch MAAA0637290-266
+Getting CSD Commodity Items For Supplier: MAAA0637290
+Starting overall batch MAAA0637186-265
+Getting CSD Commodity Items For Supplier: MAAA0637186
+Starting overall batch MAAA0636346-264
+Getting CSD Commodity Items For Supplier: MAAA0636346
+Starting overall batch MAAA0632587-263
+Getting CSD Commodity Items For Supplier: MAAA0632587
+Starting overall batch MAAA0629390-262
+Getting CSD Commodity Items For Supplier: MAAA0629390
+Starting overall batch MAAA0629336-261
+Getting CSD Commodity Items For Supplier: MAAA0629336
+Starting overall batch MAAA0629231-260
+Getting CSD Commodity Items For Supplier: MAAA0629231
+Starting overall batch MAAA0627676-259
+Getting CSD Commodity Items For Supplier: MAAA0627676
+Starting overall batch MAAA0627391-258
+Getting CSD Commodity Items For Supplier: MAAA0627391
+Starting overall batch MAAA0624271-257
+Getting CSD Commodity Items For Supplier: MAAA0624271
+Starting overall batch MAAA0618081-256
+Getting CSD Commodity Items For Supplier: MAAA0618081
+Starting overall batch MAAA0613246-255
+Getting CSD Commodity Items For Supplier: MAAA0613246
+Starting overall batch MAAA0609766-254
+Getting CSD Commodity Items For Supplier: MAAA0609766
+Starting overall batch MAAA0605649-253
+Getting CSD Commodity Items For Supplier: MAAA0605649
+Starting overall batch MAAA0604907-252
+Getting CSD Commodity Items For Supplier: MAAA0604907
+Starting overall batch MAAA0602739-251
+Getting CSD Commodity Items For Supplier: MAAA0602739
+Starting overall batch MAAA0602391-250
+Getting CSD Commodity Items For Supplier: MAAA0602391
+Starting overall batch MAAA0600085-249
+Getting CSD Commodity Items For Supplier: MAAA0600085
+Starting overall batch MAAA0597672-248
+Getting CSD Commodity Items For Supplier: MAAA0597672
+Starting overall batch MAAA0597630-247
+Getting CSD Commodity Items For Supplier: MAAA0597630
+Starting overall batch MAAA0597220-246
+Getting CSD Commodity Items For Supplier: MAAA0597220
+Starting overall batch MAAA0596224-245
+Getting CSD Commodity Items For Supplier: MAAA0596224
+Starting overall batch MAAA0595784-244
+Getting CSD Commodity Items For Supplier: MAAA0595784
+Starting overall batch MAAA0593593-243
+Getting CSD Commodity Items For Supplier: MAAA0593593
+Starting overall batch MAAA0592960-242
+Getting CSD Commodity Items For Supplier: MAAA0592960
+Starting overall batch MAAA0591548-241
+Getting CSD Commodity Items For Supplier: MAAA0591548
+Starting overall batch MAAA0584434-240
+Getting CSD Commodity Items For Supplier: MAAA0584434
+Starting overall batch MAAA0581105-239
+Getting CSD Commodity Items For Supplier: MAAA0581105
+Starting overall batch MAAA0579688-238
+Getting CSD Commodity Items For Supplier: MAAA0579688
+Starting overall batch MAAA0579563-237
+Getting CSD Commodity Items For Supplier: MAAA0579563
+Starting overall batch MAAA0573917-236
+Getting CSD Commodity Items For Supplier: MAAA0573917
+Starting overall batch MAAA0572612-235
+Getting CSD Commodity Items For Supplier: MAAA0572612
+Starting overall batch MAAA0572008-234
+Getting CSD Commodity Items For Supplier: MAAA0572008
+Starting overall batch MAAA0570331-233
+Getting CSD Commodity Items For Supplier: MAAA0570331
+Starting overall batch MAAA0569539-232
+Getting CSD Commodity Items For Supplier: MAAA0569539
+Starting overall batch MAAA0568886-231
+Getting CSD Commodity Items For Supplier: MAAA0568886
+Starting overall batch MAAA0568870-230
+Getting CSD Commodity Items For Supplier: MAAA0568870
+Starting overall batch MAAA0568347-229
+Getting CSD Commodity Items For Supplier: MAAA0568347
+Starting overall batch MAAA0567794-228
+Getting CSD Commodity Items For Supplier: MAAA0567794
+Starting overall batch MAAA0565136-227
+Getting CSD Commodity Items For Supplier: MAAA0565136
+Starting overall batch MAAA0564931-226
+Getting CSD Commodity Items For Supplier: MAAA0564931
+Starting overall batch MAAA0563717-225
+Getting CSD Commodity Items For Supplier: MAAA0563717
+Starting overall batch MAAA0563378-224
+Getting CSD Commodity Items For Supplier: MAAA0563378
+Starting overall batch MAAA0561827-223
+Getting CSD Commodity Items For Supplier: MAAA0561827
+Starting overall batch MAAA0559044-222
+Getting CSD Commodity Items For Supplier: MAAA0559044
+Starting overall batch MAAA0555954-221
+Getting CSD Commodity Items For Supplier: MAAA0555954
+Starting overall batch MAAA0555863-220
+Getting CSD Commodity Items For Supplier: MAAA0555863
+Starting overall batch MAAA0554442-219
+Getting CSD Commodity Items For Supplier: MAAA0554442
+Starting overall batch MAAA0554090-218
+Getting CSD Commodity Items For Supplier: MAAA0554090
+Starting overall batch MAAA0552996-217
+Getting CSD Commodity Items For Supplier: MAAA0552996
+Starting overall batch MAAA0547842-216
+Getting CSD Commodity Items For Supplier: MAAA0547842
+Starting overall batch MAAA0546842-215
+Getting CSD Commodity Items For Supplier: MAAA0546842
+Starting overall batch MAAA0546524-214
+Getting CSD Commodity Items For Supplier: MAAA0546524
+Starting overall batch MAAA0544242-213
+Getting CSD Commodity Items For Supplier: MAAA0544242
+Starting overall batch MAAA0538667-212
+Getting CSD Commodity Items For Supplier: MAAA0538667
+Starting overall batch MAAA0538279-211
+Getting CSD Commodity Items For Supplier: MAAA0538279
+Starting overall batch MAAA0537420-210
+Getting CSD Commodity Items For Supplier: MAAA0537420
+Starting overall batch MAAA0536859-209
+Getting CSD Commodity Items For Supplier: MAAA0536859
+Starting overall batch MAAA0536577-208
+Getting CSD Commodity Items For Supplier: MAAA0536577
+Starting overall batch MAAA0532669-207
+Getting CSD Commodity Items For Supplier: MAAA0532669
+Starting overall batch MAAA0528832-206
+Getting CSD Commodity Items For Supplier: MAAA0528832
+Starting overall batch MAAA0504986-205
+Getting CSD Commodity Items For Supplier: MAAA0504986
+Starting overall batch MAAA0504047-204
+Getting CSD Commodity Items For Supplier: MAAA0504047
+Starting overall batch MAAA0503893-203
+Getting CSD Commodity Items For Supplier: MAAA0503893
+Starting overall batch MAAA0496775-202
+Getting CSD Commodity Items For Supplier: MAAA0496775
+Starting overall batch MAAA0494698-201
+Getting CSD Commodity Items For Supplier: MAAA0494698
+Starting overall batch MAAA0492368-200
+Getting CSD Commodity Items For Supplier: MAAA0492368
+Starting overall batch MAAA0491979-199
+Getting CSD Commodity Items For Supplier: MAAA0491979
+Starting overall batch MAAA0491608-198
+Getting CSD Commodity Items For Supplier: MAAA0491608
+Starting overall batch MAAA0488251-197
+Getting CSD Commodity Items For Supplier: MAAA0488251
+Starting overall batch MAAA0485763-196
+Getting CSD Commodity Items For Supplier: MAAA0485763
+Starting overall batch MAAA0485318-195
+Getting CSD Commodity Items For Supplier: MAAA0485318
+Starting overall batch MAAA0484378-194
+Getting CSD Commodity Items For Supplier: MAAA0484378
+Starting overall batch MAAA0484115-193
+Getting CSD Commodity Items For Supplier: MAAA0484115
+Starting overall batch MAAA0481033-192
+Getting CSD Commodity Items For Supplier: MAAA0481033
+Starting overall batch MAAA0474312-191
+Getting CSD Commodity Items For Supplier: MAAA0474312
+Starting overall batch MAAA0474170-190
+Getting CSD Commodity Items For Supplier: MAAA0474170
+Starting overall batch MAAA0472995-189
+Getting CSD Commodity Items For Supplier: MAAA0472995
+Starting overall batch MAAA0472651-188
+Getting CSD Commodity Items For Supplier: MAAA0472651
+Starting overall batch MAAA0471161-187
+Getting CSD Commodity Items For Supplier: MAAA0471161
+Starting overall batch MAAA0469344-186
+Getting CSD Commodity Items For Supplier: MAAA0469344
+Starting overall batch MAAA0463901-185
+Getting CSD Commodity Items For Supplier: MAAA0463901
+Starting overall batch MAAA0461752-184
+Getting CSD Commodity Items For Supplier: MAAA0461752
+Starting overall batch MAAA0455257-183
+Getting CSD Commodity Items For Supplier: MAAA0455257
+Starting overall batch MAAA0453699-182
+Getting CSD Commodity Items For Supplier: MAAA0453699
+Starting overall batch MAAA0453156-181
+Getting CSD Commodity Items For Supplier: MAAA0453156
+Starting overall batch MAAA0446083-180
+Getting CSD Commodity Items For Supplier: MAAA0446083
+Starting overall batch MAAA0438996-179
+Getting CSD Commodity Items For Supplier: MAAA0438996
+Starting overall batch MAAA0432721-178
+Getting CSD Commodity Items For Supplier: MAAA0432721
+Starting overall batch MAAA0431429-177
+Getting CSD Commodity Items For Supplier: MAAA0431429
+Starting overall batch MAAA0428090-176
+Getting CSD Commodity Items For Supplier: MAAA0428090
+Starting overall batch MAAA0424021-175
+Getting CSD Commodity Items For Supplier: MAAA0424021
+Starting overall batch MAAA0422358-174
+Getting CSD Commodity Items For Supplier: MAAA0422358
+Starting overall batch MAAA0419774-173
+Getting CSD Commodity Items For Supplier: MAAA0419774
+Starting overall batch MAAA0419692-172
+Getting CSD Commodity Items For Supplier: MAAA0419692
+Starting overall batch MAAA0417552-171
+Getting CSD Commodity Items For Supplier: MAAA0417552
+Starting overall batch MAAA0417342-170
+Getting CSD Commodity Items For Supplier: MAAA0417342
+Starting overall batch MAAA0411812-169
+Getting CSD Commodity Items For Supplier: MAAA0411812
+Starting overall batch MAAA0410865-168
+Getting CSD Commodity Items For Supplier: MAAA0410865
+Starting overall batch MAAA0407865-167
+Getting CSD Commodity Items For Supplier: MAAA0407865
+Starting overall batch MAAA0405713-166
+Getting CSD Commodity Items For Supplier: MAAA0405713
+Starting overall batch MAAA0404008-165
+Getting CSD Commodity Items For Supplier: MAAA0404008
+Starting overall batch MAAA0403986-164
+Getting CSD Commodity Items For Supplier: MAAA0403986
+Starting overall batch MAAA0398043-163
+Getting CSD Commodity Items For Supplier: MAAA0398043
+Starting overall batch MAAA0396627-162
+Getting CSD Commodity Items For Supplier: MAAA0396627
+Starting overall batch MAAA0396289-161
+Getting CSD Commodity Items For Supplier: MAAA0396289
+Starting overall batch MAAA0393864-160
+Getting CSD Commodity Items For Supplier: MAAA0393864
+Starting overall batch MAAA0393459-159
+Getting CSD Commodity Items For Supplier: MAAA0393459
+Starting overall batch MAAA0392390-158
+Getting CSD Commodity Items For Supplier: MAAA0392390
+Starting overall batch MAAA0389879-157
+Getting CSD Commodity Items For Supplier: MAAA0389879
+Starting overall batch MAAA0387694-156
+Getting CSD Commodity Items For Supplier: MAAA0387694
+Starting overall batch MAAA0384405-155
+Getting CSD Commodity Items For Supplier: MAAA0384405
+Starting overall batch MAAA0375863-154
+Getting CSD Commodity Items For Supplier: MAAA0375863
+Starting overall batch MAAA0374936-153
+Getting CSD Commodity Items For Supplier: MAAA0374936
+Starting overall batch MAAA0373476-152
+Getting CSD Commodity Items For Supplier: MAAA0373476
+Starting overall batch MAAA0372442-151
+Getting CSD Commodity Items For Supplier: MAAA0372442
+Starting overall batch MAAA0372005-150
+Getting CSD Commodity Items For Supplier: MAAA0372005
+Starting overall batch MAAA0371600-149
+Getting CSD Commodity Items For Supplier: MAAA0371600
+Starting overall batch MAAA0370365-148
+Getting CSD Commodity Items For Supplier: MAAA0370365
+Starting overall batch MAAA0366755-147
+Getting CSD Commodity Items For Supplier: MAAA0366755
+Starting overall batch MAAA0366484-146
+Getting CSD Commodity Items For Supplier: MAAA0366484
+Starting overall batch MAAA0364555-145
+Getting CSD Commodity Items For Supplier: MAAA0364555
+Starting overall batch MAAA0364214-144
+Getting CSD Commodity Items For Supplier: MAAA0364214
+Starting overall batch MAAA0363574-143
+Getting CSD Commodity Items For Supplier: MAAA0363574
+Starting overall batch MAAA0361582-142
+Getting CSD Commodity Items For Supplier: MAAA0361582
+Starting overall batch MAAA0360533-141
+Getting CSD Commodity Items For Supplier: MAAA0360533
+Starting overall batch MAAA0359259-140
+Getting CSD Commodity Items For Supplier: MAAA0359259
+Starting overall batch MAAA0354904-139
+Getting CSD Commodity Items For Supplier: MAAA0354904
+Starting overall batch MAAA0354703-138
+Getting CSD Commodity Items For Supplier: MAAA0354703
+Starting overall batch MAAA0352335-137
+Getting CSD Commodity Items For Supplier: MAAA0352335
+Starting overall batch MAAA0349246-136
+Getting CSD Commodity Items For Supplier: MAAA0349246
+Starting overall batch MAAA0343887-135
+Getting CSD Commodity Items For Supplier: MAAA0343887
+Starting overall batch MAAA0337894-134
+Getting CSD Commodity Items For Supplier: MAAA0337894
+Starting overall batch MAAA0326302-133
+Getting CSD Commodity Items For Supplier: MAAA0326302
+Starting overall batch MAAA0324946-132
+Getting CSD Commodity Items For Supplier: MAAA0324946
+Starting overall batch MAAA0323852-131
+Getting CSD Commodity Items For Supplier: MAAA0323852
+Starting overall batch MAAA0322770-130
+Getting CSD Commodity Items For Supplier: MAAA0322770
+Starting overall batch MAAA0322351-129
+Getting CSD Commodity Items For Supplier: MAAA0322351
+Starting overall batch MAAA0320603-128
+Getting CSD Commodity Items For Supplier: MAAA0320603
+Starting overall batch MAAA0312699-127
+Getting CSD Commodity Items For Supplier: MAAA0312699
+Starting overall batch MAAA0298932-126
+Getting CSD Commodity Items For Supplier: MAAA0298932
+Starting overall batch MAAA0296666-125
+Getting CSD Commodity Items For Supplier: MAAA0296666
+Starting overall batch MAAA0290512-124
+Getting CSD Commodity Items For Supplier: MAAA0290512
+Starting overall batch MAAA0289084-123
+Getting CSD Commodity Items For Supplier: MAAA0289084
+Starting overall batch MAAA0287529-122
+Getting CSD Commodity Items For Supplier: MAAA0287529
+Starting overall batch MAAA0284043-121
+Getting CSD Commodity Items For Supplier: MAAA0284043
+Starting overall batch MAAA0282047-120
+Getting CSD Commodity Items For Supplier: MAAA0282047
+Starting overall batch MAAA0278709-119
+Getting CSD Commodity Items For Supplier: MAAA0278709
+Starting overall batch MAAA0277684-118
+Getting CSD Commodity Items For Supplier: MAAA0277684
+Starting overall batch MAAA0274459-117
+Getting CSD Commodity Items For Supplier: MAAA0274459
+Starting overall batch MAAA0262261-116
+Getting CSD Commodity Items For Supplier: MAAA0262261
+Starting overall batch MAAA0253546-115
+Getting CSD Commodity Items For Supplier: MAAA0253546
+Starting overall batch MAAA0234471-114
+Getting CSD Commodity Items For Supplier: MAAA0234471
+Starting overall batch MAAA0223936-113
+Getting CSD Commodity Items For Supplier: MAAA0223936
+Starting overall batch MAAA0216102-112
+Getting CSD Commodity Items For Supplier: MAAA0216102
+Starting overall batch MAAA0214925-111
+Getting CSD Commodity Items For Supplier: MAAA0214925
+Starting overall batch MAAA0214463-110
+Getting CSD Commodity Items For Supplier: MAAA0214463
+Starting overall batch MAAA0211875-109
+Getting CSD Commodity Items For Supplier: MAAA0211875
+Starting overall batch MAAA0210664-108
+Getting CSD Commodity Items For Supplier: MAAA0210664
+Starting overall batch MAAA0201585-107
+Getting CSD Commodity Items For Supplier: MAAA0201585
+Starting overall batch MAAA0197122-106
+Getting CSD Commodity Items For Supplier: MAAA0197122
+Starting overall batch MAAA0193661-105
+Getting CSD Commodity Items For Supplier: MAAA0193661
+Starting overall batch MAAA0193397-104
+Getting CSD Commodity Items For Supplier: MAAA0193397
+Starting overall batch MAAA0190727-103
+Getting CSD Commodity Items For Supplier: MAAA0190727
+Starting overall batch MAAA0186422-102
+Getting CSD Commodity Items For Supplier: MAAA0186422
+Starting overall batch MAAA0185716-101
+Getting CSD Commodity Items For Supplier: MAAA0185716
+Starting overall batch MAAA0182253-100
+Getting CSD Commodity Items For Supplier: MAAA0182253
+Starting overall batch MAAA0180275-99
+Getting CSD Commodity Items For Supplier: MAAA0180275
+Starting overall batch MAAA0177604-98
+Getting CSD Commodity Items For Supplier: MAAA0177604
+Starting overall batch MAAA0174711-97
+Getting CSD Commodity Items For Supplier: MAAA0174711
+Starting overall batch MAAA0174344-96
+Getting CSD Commodity Items For Supplier: MAAA0174344
+Starting overall batch MAAA0173458-95
+Getting CSD Commodity Items For Supplier: MAAA0173458
+Starting overall batch MAAA0172948-94
+Getting CSD Commodity Items For Supplier: MAAA0172948
+Starting overall batch MAAA0171827-93
+Getting CSD Commodity Items For Supplier: MAAA0171827
+Starting overall batch MAAA0171777-92
+Getting CSD Commodity Items For Supplier: MAAA0171777
+Starting overall batch MAAA0170756-91
+Getting CSD Commodity Items For Supplier: MAAA0170756
+Starting overall batch MAAA0168974-90
+Getting CSD Commodity Items For Supplier: MAAA0168974
+Starting overall batch MAAA0167335-89
+Getting CSD Commodity Items For Supplier: MAAA0167335
+Starting overall batch MAAA0160637-88
+Getting CSD Commodity Items For Supplier: MAAA0160637
+Starting overall batch MAAA0159294-87
+Getting CSD Commodity Items For Supplier: MAAA0159294
+Starting overall batch MAAA0153929-86
+Getting CSD Commodity Items For Supplier: MAAA0153929
+Starting overall batch MAAA0147275-85
+Getting CSD Commodity Items For Supplier: MAAA0147275
+Starting overall batch MAAA0142909-84
+Getting CSD Commodity Items For Supplier: MAAA0142909
+Starting overall batch MAAA0142763-83
+Getting CSD Commodity Items For Supplier: MAAA0142763
+Starting overall batch MAAA0142278-82
+Getting CSD Commodity Items For Supplier: MAAA0142278
+Starting overall batch MAAA0140752-81
+Getting CSD Commodity Items For Supplier: MAAA0140752
+Starting overall batch MAAA0136115-80
+Getting CSD Commodity Items For Supplier: MAAA0136115
+Starting overall batch MAAA0135611-79
+Getting CSD Commodity Items For Supplier: MAAA0135611
+Starting overall batch MAAA0135530-78
+Getting CSD Commodity Items For Supplier: MAAA0135530
+Starting overall batch MAAA0133565-77
+Getting CSD Commodity Items For Supplier: MAAA0133565
+Starting overall batch MAAA0131908-76
+Getting CSD Commodity Items For Supplier: MAAA0131908
+Starting overall batch MAAA0127909-75
+Getting CSD Commodity Items For Supplier: MAAA0127909
+Starting overall batch MAAA0109368-74
+Getting CSD Commodity Items For Supplier: MAAA0109368
+Starting overall batch MAAA0106494-73
+Getting CSD Commodity Items For Supplier: MAAA0106494
+Starting overall batch MAAA0105670-72
+Getting CSD Commodity Items For Supplier: MAAA0105670
+Starting overall batch MAAA0102440-71
+Getting CSD Commodity Items For Supplier: MAAA0102440
+Starting overall batch MAAA0100369-70
+Getting CSD Commodity Items For Supplier: MAAA0100369
+Starting overall batch MAAA0098959-69
+Getting CSD Commodity Items For Supplier: MAAA0098959
+Starting overall batch MAAA0098302-68
+Getting CSD Commodity Items For Supplier: MAAA0098302
+Starting overall batch MAAA0096361-67
+Getting CSD Commodity Items For Supplier: MAAA0096361
+Starting overall batch MAAA0095858-66
+Getting CSD Commodity Items For Supplier: MAAA0095858
+Starting overall batch MAAA0095815-65
+Getting CSD Commodity Items For Supplier: MAAA0095815
+Starting overall batch MAAA0095812-64
+Getting CSD Commodity Items For Supplier: MAAA0095812
+Starting overall batch MAAA0095298-63
+Getting CSD Commodity Items For Supplier: MAAA0095298
+Starting overall batch MAAA0094645-62
+Getting CSD Commodity Items For Supplier: MAAA0094645
+Starting overall batch MAAA0094378-61
+Getting CSD Commodity Items For Supplier: MAAA0094378
+Starting overall batch MAAA0093225-60
+Getting CSD Commodity Items For Supplier: MAAA0093225
+Starting overall batch MAAA0091799-59
+Getting CSD Commodity Items For Supplier: MAAA0091799
+Starting overall batch MAAA0091554-58
+Getting CSD Commodity Items For Supplier: MAAA0091554
+Starting overall batch MAAA0091019-57
+Getting CSD Commodity Items For Supplier: MAAA0091019
+Starting overall batch MAAA0090812-56
+Getting CSD Commodity Items For Supplier: MAAA0090812
+Starting overall batch MAAA0087834-55
+Getting CSD Commodity Items For Supplier: MAAA0087834
+Starting overall batch MAAA0087453-54
+Getting CSD Commodity Items For Supplier: MAAA0087453
+Starting overall batch MAAA0083302-53
+Getting CSD Commodity Items For Supplier: MAAA0083302
+Starting overall batch MAAA0082697-52
+Getting CSD Commodity Items For Supplier: MAAA0082697
+Starting overall batch MAAA0082594-51
+Getting CSD Commodity Items For Supplier: MAAA0082594
+Starting overall batch MAAA0082313-50
+Getting CSD Commodity Items For Supplier: MAAA0082313
+Starting overall batch MAAA0078650-49
+Getting CSD Commodity Items For Supplier: MAAA0078650
+Starting overall batch MAAA0075085-48
+Getting CSD Commodity Items For Supplier: MAAA0075085
+Starting overall batch MAAA0073783-47
+Getting CSD Commodity Items For Supplier: MAAA0073783
+Starting overall batch MAAA0073571-46
+Getting CSD Commodity Items For Supplier: MAAA0073571
+Starting overall batch MAAA0065409-45
+Getting CSD Commodity Items For Supplier: MAAA0065409
+Starting overall batch MAAA0059828-44
+Getting CSD Commodity Items For Supplier: MAAA0059828
+Starting overall batch MAAA0056560-43
+Getting CSD Commodity Items For Supplier: MAAA0056560
+Starting overall batch MAAA0055839-42
+Getting CSD Commodity Items For Supplier: MAAA0055839
+Starting overall batch MAAA0051967-41
+Getting CSD Commodity Items For Supplier: MAAA0051967
+Starting overall batch MAAA0051784-40
+Getting CSD Commodity Items For Supplier: MAAA0051784
+Starting overall batch MAAA0050283-39
+Getting CSD Commodity Items For Supplier: MAAA0050283
+Starting overall batch MAAA0048634-38
+Getting CSD Commodity Items For Supplier: MAAA0048634
+Starting overall batch MAAA0048209-37
+Getting CSD Commodity Items For Supplier: MAAA0048209
+Starting overall batch MAAA0045005-36
+Getting CSD Commodity Items For Supplier: MAAA0045005
+Starting overall batch MAAA0041614-35
+Getting CSD Commodity Items For Supplier: MAAA0041614
+Starting overall batch MAAA0040878-34
+Getting CSD Commodity Items For Supplier: MAAA0040878
+Starting overall batch MAAA0040819-33
+Getting CSD Commodity Items For Supplier: MAAA0040819
+Starting overall batch MAAA0040291-32
+Getting CSD Commodity Items For Supplier: MAAA0040291
+Starting overall batch MAAA0039599-31
+Getting CSD Commodity Items For Supplier: MAAA0039599
+Starting overall batch MAAA0038220-30
+Getting CSD Commodity Items For Supplier: MAAA0038220
+Starting overall batch MAAA0037680-29
+Getting CSD Commodity Items For Supplier: MAAA0037680
+Starting overall batch MAAA0033006-28
+Getting CSD Commodity Items For Supplier: MAAA0033006
+Starting overall batch MAAA0032774-27
+Getting CSD Commodity Items For Supplier: MAAA0032774
+Starting overall batch MAAA0032737-26
+Getting CSD Commodity Items For Supplier: MAAA0032737
+Starting overall batch MAAA0030336-25
+Getting CSD Commodity Items For Supplier: MAAA0030336
+Starting overall batch MAAA0025983-24
+Getting CSD Commodity Items For Supplier: MAAA0025983
+Starting overall batch MAAA0024356-23
+Getting CSD Commodity Items For Supplier: MAAA0024356
+Starting overall batch MAAA0022836-22
+Getting CSD Commodity Items For Supplier: MAAA0022836
+Starting overall batch MAAA0018112-21
+Getting CSD Commodity Items For Supplier: MAAA0018112
+Starting overall batch MAAA0016221-20
+Getting CSD Commodity Items For Supplier: MAAA0016221
+Starting overall batch MAAA0014497-19
+Getting CSD Commodity Items For Supplier: MAAA0014497
+Starting overall batch MAAA0014273-18
+Getting CSD Commodity Items For Supplier: MAAA0014273
+Starting overall batch MAAA0014227-17
+Getting CSD Commodity Items For Supplier: MAAA0014227
+Starting overall batch MAAA0014201-16
+Getting CSD Commodity Items For Supplier: MAAA0014201
+Starting overall batch MAAA0012442-15
+Getting CSD Commodity Items For Supplier: MAAA0012442
+Starting overall batch MAAA0011955-14
+Getting CSD Commodity Items For Supplier: MAAA0011955
+Starting overall batch MAAA0010719-13
+Getting CSD Commodity Items For Supplier: MAAA0010719
+Starting overall batch MAAA0007962-12
+Getting CSD Commodity Items For Supplier: MAAA0007962
+Starting overall batch MAAA0007383-11
+Getting CSD Commodity Items For Supplier: MAAA0007383
+Starting overall batch MAAA0005779-10
+Getting CSD Commodity Items For Supplier: MAAA0005779
+Starting overall batch MAAA0005106-9
+Getting CSD Commodity Items For Supplier: MAAA0005106
+Starting overall batch MAAA0004538-8
+Getting CSD Commodity Items For Supplier: MAAA0004538
+Starting overall batch MAAA0004514-7
+Getting CSD Commodity Items For Supplier: MAAA0004514
+Starting overall batch MAAA0004392-6
+Getting CSD Commodity Items For Supplier: MAAA0004392
+Starting overall batch MAAA0002853-5
+Getting CSD Commodity Items For Supplier: MAAA0002853
+Starting overall batch MAAA0002536-4
+Getting CSD Commodity Items For Supplier: MAAA0002536
+Starting overall batch MAAA0002259-3
+Getting CSD Commodity Items For Supplier: MAAA0002259
+Starting overall batch MAAA0002225-2
+Getting CSD Commodity Items For Supplier: MAAA0002225
+Starting overall batch MAAA0000547-1
+Getting CSD Commodity Items For Supplier: MAAA0000547
+Starting overall batch MAAA0000499-0
+Getting CSD Commodity Items For Supplier: MAAA0000499
+CSD Supplier Group Items found: 20
+Getting CRM Commodity Items For Supplier: 6aad9d59-83c0-e811-b741-00155d038505
+CSD Supplier Group Items found: 659
+Getting CRM Commodity Items For Supplier: 0d4eef1b-023a-e611-b836-00155d019770
+CSD Supplier Group Items found: 73404
+Getting CRM Commodity Items For Supplier: d2a8e2a4-85c0-e811-b741-00155d038505

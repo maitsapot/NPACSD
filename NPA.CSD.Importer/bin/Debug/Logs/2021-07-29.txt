@@ -1,0 +1,10 @@
+Time                            Level           Category                        RecordId                        Message
+2021-07-29T09:58:49             Information     General                         Not Set                         Session Started
+2021-07-29T15:19:31             Information     General                         Not Set                         Session Started
+2021-07-29T15:25:34             Information     General                         Not Set                         Session Started
+2021-07-29T15:31:58             Information     General                         Not Set                         Session Started
+2021-07-29T15:33:20             Information     General                         Not Set                         Session Started
+2021-07-29T15:33:51             Information     General                         Not Set                         Session Started
+2021-07-29T15:38:36             Information     General                         Not Set                         Session Started
+2021-07-29T15:42:34             Information     General                         Not Set                         Session Started
+2021-07-29T15:46:11             Information     General                         Not Set                         Session Started

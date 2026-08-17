@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CSDCRMDataWarehouseModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="crmSupplierNumbers">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="256" Nullable="false" />
+  </EntityType>
+  <EntityType Name="csdSupplierNumbers">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="256" Nullable="false" />
+  </EntityType>
+  <EntityType Name="SupplierAddressStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="SupplierCommodityGroupStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="SupplierContactsStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="SupplierDirectorStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="SupplierGroupItemStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="SupplierOwnershipStats">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SupplierNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="CrmCount" Type="bigint" />
+    <Property Name="SitaCount" Type="bigint" />
+    <Property Name="ChangeDate" Type="datetime" />
+  </EntityType>
+  <Function Name="nvsp_ClearCrmSupplierNumbers" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="nvsp_ClearCsdSupplierNumbers" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <EntityContainer Name="CSDCRMDataWarehouseModelStoreContainer">
+    <EntitySet Name="crmSupplierNumbers" EntityType="Self.crmSupplierNumbers" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="csdSupplierNumbers" EntityType="Self.csdSupplierNumbers" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierAddressStats" EntityType="Self.SupplierAddressStats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierCommodityGroupStats" EntityType="Self.SupplierCommodityGroupStats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierContactsStats" EntityType="Self.SupplierContactsStats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierDirectorStats" EntityType="Self.SupplierDirectorStats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierGroupItemStats" EntityType="Self.SupplierGroupItemStats" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="SupplierOwnershipStats" EntityType="Self.SupplierOwnershipStats" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

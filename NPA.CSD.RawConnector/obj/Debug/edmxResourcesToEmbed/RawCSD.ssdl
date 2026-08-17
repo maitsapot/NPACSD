@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="CSDStgV2_SyncModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <Function Name="uspGetDirectorGroupCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierAddressCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierContactCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierGroupCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierGroupItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierGroupItemsCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="uspGetSupplierOwnershipCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+  </Function>
+  <EntityContainer Name="CSDStgV2_SyncModelStoreContainer" />
+</Schema>

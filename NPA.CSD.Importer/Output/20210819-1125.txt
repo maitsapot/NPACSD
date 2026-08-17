@@ -1,0 +1,28 @@
+STARTING: 2021/08/19 11:48:25
+Creating CRM Connection
+CRM Connection Established
+Initializing Account Repository
+2021/08/19 11:48:32
+Start Date: 0001/01/01 00:00:00
+End Date: 2021/08/19 11:48:32
+Government Type Lookups cached
+Country of Origin Lookups cached
+Id Type Lookups cached
+Business State Code Lookups cached
+Supplier Type Lookups cached
+Supplier Sub Type Lookups cached
+Fetching existing Suppliers
+Fetching Suppliers from CSD Database
+1 Suppliers retrieved
+Mapping to local SupplierAccount objects
+Mapping to CRM Entities
+0/1 mapped. 0 failed
+1 mapped successfully
+Filtered down to 1 using dates
+0 excluded by dates
+1 updates
+0 creations
+Running insert batches
+Running update batches
+FINISHED
+2021/08/19 11:50:18

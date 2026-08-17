@@ -1,0 +1,20 @@
+STARTING: 2021/07/23 21:30:14
+Creating CRM Connection
+CRM Connection Established
+Initializing Account Repository
+2021/07/23 21:30:15
+Start Date: 2012/12/31 22:00:00
+End Date: 2021/07/23 21:30:16
+Government Type Lookups cached
+Country of Origin Lookups cached
+Id Type Lookups cached
+Business State Code Lookups cached
+Supplier Type Lookups cached
+Supplier Sub Type Lookups cached
+Fetching existing Suppliers
+Fetching Suppliers from CSD Database
+1 Suppliers retrieved
+Mapping to local SupplierAccount objects
+MESSAGE: Input string was not in a correct format.
+STACKTRACE:    at NPA.CSD.Repositories.AccountRepository.ImportAccounts() in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\NPA.CSD.Repositories\AccountRepository.cs:line 297
+   at NPA.CSD.Importer.Program.Main(String[] args) in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\Program.cs:line 64

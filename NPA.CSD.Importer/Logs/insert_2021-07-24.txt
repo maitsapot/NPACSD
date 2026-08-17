@@ -1,0 +1,12 @@
+Attempted to divide by zero. -    at NPA.CSD.Repositories.BaseRepository.<ProcessInsertBatchesWithSemaphore>b__25_1(<>f__AnonymousType0`2 x) in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\NPA.CSD.Repositories\BaseRepository.cs:line 97
+   at System.Linq.Lookup`2.Create[TSource](IEnumerable`1 source, Func`2 keySelector, Func`2 elementSelector, IEqualityComparer`1 comparer)
+   at System.Linq.GroupedEnumerable`3.GetEnumerator()
+   at System.Linq.Enumerable.WhereSelectEnumerableIterator`2.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at NPA.CSD.Repositories.BaseRepository.<ProcessInsertBatchesWithSemaphore>d__25.MoveNext() in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\NPA.CSD.Repositories\BaseRepository.cs:line 95
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw()
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at NPA.CSD.Repositories.SupplierCommodityRepository.<ImportGroupBySupplier>d__16.MoveNext() in D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.Importer\NPA.CSD.Repositories\SupplierCommodityRepository.cs:line 262

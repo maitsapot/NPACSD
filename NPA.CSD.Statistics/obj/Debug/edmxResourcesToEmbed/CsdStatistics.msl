@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="CSDCRMDataWarehouseModelStoreContainer" CdmEntityContainer="CSDCRMDataWarehouseEntities">
+    <EntitySetMapping Name="SupplierAddressStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierAddressStat">
+        <MappingFragment StoreEntitySet="SupplierAddressStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupplierCommodityGroupStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierCommodityGroupStat">
+        <MappingFragment StoreEntitySet="SupplierCommodityGroupStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupplierContactsStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierContactsStat">
+        <MappingFragment StoreEntitySet="SupplierContactsStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupplierDirectorStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierDirectorStat">
+        <MappingFragment StoreEntitySet="SupplierDirectorStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupplierGroupItemStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierGroupItemStat">
+        <MappingFragment StoreEntitySet="SupplierGroupItemStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SupplierOwnershipStats">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.SupplierOwnershipStat">
+        <MappingFragment StoreEntitySet="SupplierOwnershipStats">
+          <ScalarProperty Name="Id" ColumnName="Id" />
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="CrmCount" ColumnName="CrmCount" />
+          <ScalarProperty Name="SitaCount" ColumnName="SitaCount" />
+          <ScalarProperty Name="ChangeDate" ColumnName="ChangeDate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="nvsp_ClearCrmSupplierNumbers" FunctionName="CSDCRMDataWarehouseModel.Store.nvsp_ClearCrmSupplierNumbers" />
+    <FunctionImportMapping FunctionImportName="nvsp_ClearCsdSupplierNumbers" FunctionName="CSDCRMDataWarehouseModel.Store.nvsp_ClearCsdSupplierNumbers" />
+    <EntitySetMapping Name="crmSupplierNumbers">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.crmSupplierNumber">
+        <MappingFragment StoreEntitySet="crmSupplierNumbers">
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="csdSupplierNumbers">
+      <EntityTypeMapping TypeName="CSDCRMDataWarehouseModel.csdSupplierNumber">
+        <MappingFragment StoreEntitySet="csdSupplierNumbers">
+          <ScalarProperty Name="SupplierNumber" ColumnName="SupplierNumber" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

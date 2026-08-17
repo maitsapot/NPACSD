@@ -1,0 +1,16 @@
+Time                            Level           Category                        RecordId                        Message
+2021-07-26T00:00:09             Information     General                         Not Set                         Session Started
+2021-07-26T00:00:34             Information     General                         Not Set                         Session Started
+2021-07-26T00:01:46             Information     General                         Not Set                         Session Started
+2021-07-26T00:02:32             Information     General                         Not Set                         Session Started
+2021-07-26T00:12:22             Information     General                         Not Set                         Session Started
+2021-07-26T00:13:28             Information     General                         Not Set                         Session Started
+2021-07-26T00:14:21             Information     General                         Not Set                         Session Started
+2021-07-26T00:36:47             Information     General                         Not Set                         Session Started
+2021-07-26T00:37:34             Information     General                         Not Set                         Session Started
+2021-07-26T01:18:12             Information     General                         Not Set                         Session Started
+2021-07-26T01:19:13             Information     General                         Not Set                         Session Started
+2021-07-26T01:29:20             Information     General                         Not Set                         Session Started
+2021-07-26T01:29:56             Information     General                         Not Set                         Session Started
+2021-07-26T01:41:56             Information     General                         Not Set                         Session Started
+2021-07-26T01:43:09             Information     General                         Not Set                         Session Started

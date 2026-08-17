@@ -1,0 +1,26 @@
+STARTING: 2021/07/07 17:55:16
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/07 17:55:17
+Flatten enabled: True
+Fetching existing Suppliers
+Suppliers targeted: 4268
+Flattend commodities fetched: 79886
+Getting existing supplier commodity groups
+Commodity Groups extracted: 3527200
+Commodity Groups cached: 3527200
+Starting overall batch 4268-0
+OverallBatchesDone: 0
+2021/07/07 18:08:31
+Starting overall batch MAAA1100601-4267
+Getting CSD Commodity Items For Supplier: MAAA1100601
+CSD Supplier Group Items found: 686
+Matching number between CRM and CSD, skipping record
+Getting CSD Commodity Items For Supplier: MAAA1100601
+CSD Supplier Group Items found: 686
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1100601-4267
+OverallBatchesDone: 1
+2021/07/07 18:10:23
+Starting overall batch MAAA1089733-4266

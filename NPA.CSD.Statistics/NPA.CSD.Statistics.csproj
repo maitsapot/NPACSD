@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>NPA.CSD.Statistics</RootNamespace>
+    <AssemblyName>NPA.CSD.Statistics</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="crmSupplierNumber.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CsdStatistics.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CsdStatistics.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CsdStatistics.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="CsdStatistics.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CsdStatistics.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="csdSupplierNumber.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Lookups\StatsRunnerStatus.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Retrieval\AddressCounter.cs" />
+    <Compile Include="Retrieval\ContactCounter.cs" />
+    <Compile Include="Retrieval\DirectorCounter.cs" />
+    <Compile Include="Retrieval\GroupCounter.cs" />
+    <Compile Include="Retrieval\GroupItemCounter.cs" />
+    <Compile Include="Retrieval\OwnershipCounter.cs" />
+    <Compile Include="Runners\GroupItemStatsRunner.cs" />
+    <Compile Include="Runners\OverallStatsRunner.cs" />
+    <Compile Include="Upsert\GroupItemStatSetter.cs" />
+    <Compile Include="Runners\SupplierNumberStatsRunner.cs" />
+    <Compile Include="Services\GroupStatsService.cs" />
+    <Compile Include="Services\StatsService.cs" />
+    <Compile Include="SupplierAddressStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierCommodityGroupStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierContactsStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierDirectorStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierGroupItemStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="SupplierOwnershipStat.cs">
+      <DependentUpon>CsdStatistics.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Upsert\OverallStatsSetter.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EntityDeploy Include="CsdStatistics.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>CsdStatistics.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.Config" />
+    <None Include="CsdStatistics.edmx.diagram">
+      <DependentUpon>CsdStatistics.edmx</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CsdStatistics.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>CsdStatistics.Context.cs</LastGenOutput>
+      <DependentUpon>CsdStatistics.edmx</DependentUpon>
+    </Content>
+    <Content Include="CsdStatistics.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>CsdStatistics.edmx</DependentUpon>
+      <LastGenOutput>CsdStatistics.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\..\NPA.CSD.Connector\NPA.CSD.Connector.csproj">
+      <Project>{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}</Project>
+      <Name>NPA.CSD.Connector</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\NPA.XRM.EF\NPA.XRM.EF.csproj">
+      <Project>{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}</Project>
+      <Name>NPA.XRM.EF</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NPA.CSD.Importer\NPA.CSD.Interfaces\NPA.CSD.Interfaces.csproj">
+      <Project>{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}</Project>
+      <Name>NPA.CSD.Interfaces</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NPA.CSD.RawConnector\NPA.CSD.RawConnector.csproj">
+      <Project>{14DE58D1-914B-46DD-9B23-416FED50F710}</Project>
+      <Name>NPA.CSD.RawConnector</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

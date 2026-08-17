@@ -1,0 +1,11 @@
+STARTING: 2021/08/01 20:51:13
+Creating CRM Connection
+CRM Connection Established
+Initializing Back Account Repository
+2021/08/01 20:51:17
+Start Date: 0001/01/01 00:00:00
+End Date: 2021/08/01 20:51:18
+Bank Account Statuses Lookups cached
+Fetching existing addresses
+991154 existing bank accounts found
+Fetching existing Suppliers

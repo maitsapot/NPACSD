@@ -1,0 +1,9 @@
+STARTING: 2021/08/02 15:12:35
+Stat Runner Starting
+Stat Runner Ready
+PROBLEM: Not implied Key (V0) - <0:crmSupplierNumbers.Id-crmSupplierNumbers.Id>
+ERROR (3002): Problem in Mapping Fragment starting at line 72: Potential runtime violation of table crmSupplierNumbers's keys (crmSupplierNumbers.Id): Columns (crmSupplierNumbers.Id) are mapped to EntitySet crmSupplierNumbers's properties (crmSupplierNumbers.Id) on the conceptual side but they do not form the EntitySet's key properties (crmSupplierNumbers.Id, crmSupplierNumbers.SupplierNumber).
+
+PROBLEM: Not implied Key (V0) - <0:csdSupplierNumbers.Id-csdSupplierNumbers.Id>
+ERROR (3002): Problem in Mapping Fragment starting at line 80: Potential runtime violation of table csdSupplierNumbers's keys (csdSupplierNumbers.Id): Columns (csdSupplierNumbers.Id) are mapped to EntitySet csdSupplierNumbers's properties (csdSupplierNumbers.Id) on the conceptual side but they do not form the EntitySet's key properties (csdSupplierNumbers.Id, csdSupplierNumbers.SupplierNumber).
+

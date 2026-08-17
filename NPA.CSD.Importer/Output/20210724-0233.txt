@@ -1,0 +1,530 @@
+STARTING: 2021/07/24 02:55:33
+FINISHED
+2021/07/24 02:55:33
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/24 02:55:33
+Flatten enabled: True
+Fetching existing Suppliers
+Suppliers targeted: 215
+Flattend commodities fetched: 79886
+Getting existing supplier commodity groups
+Commodity Groups extracted: 3549362
+Commodity Groups cached: 3549362
+Starting overall batch 215-0
+Starting overall batch MAAA0546524-214
+Getting CSD Commodity Items For Supplier: MAAA0546524
+Starting overall batch MAAA0544242-213
+Getting CSD Commodity Items For Supplier: MAAA0544242
+Starting overall batch MAAA0538667-212
+Getting CSD Commodity Items For Supplier: MAAA0538667
+Starting overall batch MAAA0538279-211
+Starting overall batch MAAA0537420-210
+Starting overall batch MAAA0536859-209
+Starting overall batch MAAA0536577-208
+Starting overall batch MAAA0532669-207
+Starting overall batch MAAA0528832-206
+Starting overall batch MAAA0504986-205
+Starting overall batch MAAA0504047-204
+Starting overall batch MAAA0503893-203
+Starting overall batch MAAA0496775-202
+Starting overall batch MAAA0494698-201
+Starting overall batch MAAA0492368-200
+Starting overall batch MAAA0491979-199
+Starting overall batch MAAA0491608-198
+Starting overall batch MAAA0488251-197
+Starting overall batch MAAA0485763-196
+Starting overall batch MAAA0485318-195
+Starting overall batch MAAA0484378-194
+Starting overall batch MAAA0484115-193
+Starting overall batch MAAA0481033-192
+Starting overall batch MAAA0474312-191
+Starting overall batch MAAA0474170-190
+Starting overall batch MAAA0472995-189
+Starting overall batch MAAA0472651-188
+Starting overall batch MAAA0471161-187
+Starting overall batch MAAA0469344-186
+Starting overall batch MAAA0463901-185
+Starting overall batch MAAA0461752-184
+Starting overall batch MAAA0455257-183
+Starting overall batch MAAA0453699-182
+Starting overall batch MAAA0453156-181
+Starting overall batch MAAA0446083-180
+Starting overall batch MAAA0438996-179
+Starting overall batch MAAA0432721-178
+Starting overall batch MAAA0431429-177
+Starting overall batch MAAA0428090-176
+Starting overall batch MAAA0424021-175
+Starting overall batch MAAA0422358-174
+Starting overall batch MAAA0419774-173
+Starting overall batch MAAA0419692-172
+Starting overall batch MAAA0417552-171
+Starting overall batch MAAA0417342-170
+Starting overall batch MAAA0411812-169
+Starting overall batch MAAA0410865-168
+Starting overall batch MAAA0407865-167
+Starting overall batch MAAA0405713-166
+Starting overall batch MAAA0404008-165
+Starting overall batch MAAA0403986-164
+Starting overall batch MAAA0398043-163
+Starting overall batch MAAA0396627-162
+Starting overall batch MAAA0396289-161
+Starting overall batch MAAA0393864-160
+Starting overall batch MAAA0393459-159
+Starting overall batch MAAA0392390-158
+Starting overall batch MAAA0389879-157
+Starting overall batch MAAA0387694-156
+Starting overall batch MAAA0384405-155
+Starting overall batch MAAA0375863-154
+Starting overall batch MAAA0374936-153
+Starting overall batch MAAA0373476-152
+Starting overall batch MAAA0372442-151
+Starting overall batch MAAA0372005-150
+Starting overall batch MAAA0371600-149
+Starting overall batch MAAA0370365-148
+Starting overall batch MAAA0366755-147
+Starting overall batch MAAA0366484-146
+Starting overall batch MAAA0364555-145
+Starting overall batch MAAA0364214-144
+Starting overall batch MAAA0363574-143
+Starting overall batch MAAA0361582-142
+Starting overall batch MAAA0360533-141
+Starting overall batch MAAA0359259-140
+Starting overall batch MAAA0354904-139
+Starting overall batch MAAA0354703-138
+Starting overall batch MAAA0352335-137
+Starting overall batch MAAA0349246-136
+Starting overall batch MAAA0343887-135
+Starting overall batch MAAA0337894-134
+Starting overall batch MAAA0326302-133
+Starting overall batch MAAA0324946-132
+Starting overall batch MAAA0323852-131
+Starting overall batch MAAA0322770-130
+Starting overall batch MAAA0322351-129
+Starting overall batch MAAA0320603-128
+Starting overall batch MAAA0312699-127
+Starting overall batch MAAA0298932-126
+Starting overall batch MAAA0296666-125
+Starting overall batch MAAA0290512-124
+Starting overall batch MAAA0289084-123
+Starting overall batch MAAA0287529-122
+Starting overall batch MAAA0284043-121
+Starting overall batch MAAA0282047-120
+Starting overall batch MAAA0278709-119
+Starting overall batch MAAA0277684-118
+Starting overall batch MAAA0274459-117
+Starting overall batch MAAA0262261-116
+Starting overall batch MAAA0253546-115
+Starting overall batch MAAA0234471-114
+Starting overall batch MAAA0223936-113
+Starting overall batch MAAA0216102-112
+Starting overall batch MAAA0214925-111
+Starting overall batch MAAA0214463-110
+Starting overall batch MAAA0211875-109
+Starting overall batch MAAA0210664-108
+Starting overall batch MAAA0201585-107
+Starting overall batch MAAA0197122-106
+Starting overall batch MAAA0193661-105
+Starting overall batch MAAA0193397-104
+Starting overall batch MAAA0190727-103
+Starting overall batch MAAA0186422-102
+Starting overall batch MAAA0185716-101
+Starting overall batch MAAA0182253-100
+Starting overall batch MAAA0180275-99
+Starting overall batch MAAA0177604-98
+Starting overall batch MAAA0174711-97
+Starting overall batch MAAA0174344-96
+Starting overall batch MAAA0173458-95
+Starting overall batch MAAA0172948-94
+Starting overall batch MAAA0171827-93
+Starting overall batch MAAA0171777-92
+Starting overall batch MAAA0170756-91
+Starting overall batch MAAA0168974-90
+Starting overall batch MAAA0167335-89
+Starting overall batch MAAA0160637-88
+Starting overall batch MAAA0159294-87
+Starting overall batch MAAA0153929-86
+Starting overall batch MAAA0147275-85
+Starting overall batch MAAA0142909-84
+Starting overall batch MAAA0142763-83
+Starting overall batch MAAA0142278-82
+Starting overall batch MAAA0140752-81
+Starting overall batch MAAA0136115-80
+Starting overall batch MAAA0135611-79
+Starting overall batch MAAA0135530-78
+Starting overall batch MAAA0133565-77
+Starting overall batch MAAA0131908-76
+Starting overall batch MAAA0127909-75
+Starting overall batch MAAA0109368-74
+Starting overall batch MAAA0106494-73
+Starting overall batch MAAA0105670-72
+Starting overall batch MAAA0102440-71
+Starting overall batch MAAA0100369-70
+Starting overall batch MAAA0098959-69
+Starting overall batch MAAA0098302-68
+Starting overall batch MAAA0096361-67
+Starting overall batch MAAA0095858-66
+Starting overall batch MAAA0095815-65
+Starting overall batch MAAA0095812-64
+Starting overall batch MAAA0095298-63
+Starting overall batch MAAA0094645-62
+Starting overall batch MAAA0094378-61
+Starting overall batch MAAA0093225-60
+Starting overall batch MAAA0091799-59
+Starting overall batch MAAA0091554-58
+Starting overall batch MAAA0091019-57
+Starting overall batch MAAA0090812-56
+Starting overall batch MAAA0087834-55
+Starting overall batch MAAA0087453-54
+Starting overall batch MAAA0083302-53
+Starting overall batch MAAA0082697-52
+Starting overall batch MAAA0082594-51
+Starting overall batch MAAA0082313-50
+Starting overall batch MAAA0078650-49
+Starting overall batch MAAA0075085-48
+Starting overall batch MAAA0073783-47
+Starting overall batch MAAA0073571-46
+Starting overall batch MAAA0065409-45
+Starting overall batch MAAA0059828-44
+Starting overall batch MAAA0056560-43
+Starting overall batch MAAA0055839-42
+Starting overall batch MAAA0051967-41
+Starting overall batch MAAA0051784-40
+Starting overall batch MAAA0050283-39
+Starting overall batch MAAA0048634-38
+Starting overall batch MAAA0048209-37
+Starting overall batch MAAA0045005-36
+Starting overall batch MAAA0041614-35
+Starting overall batch MAAA0040878-34
+Starting overall batch MAAA0040819-33
+Starting overall batch MAAA0040291-32
+Starting overall batch MAAA0039599-31
+Starting overall batch MAAA0038220-30
+Starting overall batch MAAA0037680-29
+Starting overall batch MAAA0033006-28
+Starting overall batch MAAA0032774-27
+Starting overall batch MAAA0032737-26
+Starting overall batch MAAA0030336-25
+Starting overall batch MAAA0025983-24
+Starting overall batch MAAA0024356-23
+Starting overall batch MAAA0022836-22
+Starting overall batch MAAA0018112-21
+Starting overall batch MAAA0016221-20
+Starting overall batch MAAA0014497-19
+Starting overall batch MAAA0014273-18
+Starting overall batch MAAA0014227-17
+Starting overall batch MAAA0014201-16
+Starting overall batch MAAA0012442-15
+Starting overall batch MAAA0011955-14
+Starting overall batch MAAA0010719-13
+Starting overall batch MAAA0007962-12
+Starting overall batch MAAA0007383-11
+Starting overall batch MAAA0005779-10
+Starting overall batch MAAA0005106-9
+Starting overall batch MAAA0004538-8
+Starting overall batch MAAA0004514-7
+Starting overall batch MAAA0004392-6
+Starting overall batch MAAA0002853-5
+Starting overall batch MAAA0002536-4
+Starting overall batch MAAA0002259-3
+Starting overall batch MAAA0002225-2
+Starting overall batch MAAA0000547-1
+Starting overall batch MAAA0000499-0
+CSD Supplier Group Items found: 0
+No records found
+Getting CRM Commodity Items For Supplier: 112e9255-2355-e811-a893-00155d074bb1
+CSD Supplier Group Items found: 107
+Getting CRM Commodity Items For Supplier: d3a8cfac-3c57-e811-a893-00155d074bb1
+CSD Supplier Group Items found: 62720
+Getting CRM Commodity Items For Supplier: 15ea84ba-3e57-e811-a893-00155d074bb1
+CRM Supplier Group Items found: 5
+0 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+Mapping to CRM Entities
+Running insert batches
+2021/07/24 02:58:56: Processing Insert Batches
+Insert On: True
+RecordType: commoditygroupitem
+mappingSuccessCount: 0
+mappingFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+insertSuccessCount: 0
+insertFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+updateSuccessCount: 0
+updateFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+cachedEntities: System.Collections.Generic.List`1[System.Collections.Generic.KeyValuePair`2[System.String,System.Int32]]
+totalRecords: 0
+excludedByDate: 0
+totalInserts: 0
+totalUpdates: 0
+Duration: 00:03:22.4733426
+
+Running update batches
+2021/07/24 02:58:56: Processing Update Batches
+Update On: True
+Getting CSD Commodity Items For Supplier: MAAA0538279
+CSD Supplier Group Items found: 2000
+Getting CRM Commodity Items For Supplier: faa3cfac-3c57-e811-a893-00155d074bb1
+CRM Supplier Group Items found: 29
+107 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Running insert batches
+2021/07/24 02:59:46: Processing Insert Batches
+Insert On: True
+RecordType: commoditygroupitem
+mappingSuccessCount: 214
+mappingFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+insertSuccessCount: 0
+insertFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+updateSuccessCount: 0
+updateFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+cachedEntities: System.Collections.Generic.List`1[System.Collections.Generic.KeyValuePair`2[System.String,System.Int32]]
+totalRecords: 0
+excludedByDate: 0
+totalInserts: 0
+totalUpdates: 0
+Duration: 00:04:12.3115459
+
+Insert Batches pending: 0
+Batches completed 1
+Running update batches
+2021/07/24 02:59:52: Processing Update Batches
+Update On: True
+Update Batches pending: 0
+Batches completed 1
+Getting CSD Commodity Items For Supplier: MAAA0537420
+CSD Supplier Group Items found: 16
+Getting CRM Commodity Items For Supplier: 3ed9296f-6557-e811-a893-00155d074bb1
+CRM Supplier Group Items found: 314
+16 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Running insert batches
+2021/07/24 03:01:44: Processing Insert Batches
+Insert On: True
+RecordType: commoditygroupitem
+mappingSuccessCount: 246
+mappingFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+insertSuccessCount: 0
+insertFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+updateSuccessCount: 0
+updateFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+cachedEntities: System.Collections.Generic.List`1[System.Collections.Generic.KeyValuePair`2[System.String,System.Int32]]
+totalRecords: 0
+excludedByDate: 0
+totalInserts: 0
+totalUpdates: 0
+Duration: 00:06:10.1264469
+
+Insert Batches pending: 0
+CRM Supplier Group Items found: 2000
+2000 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+1000/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Running insert batches
+2021/07/24 03:01:45: Processing Insert Batches
+Insert On: True
+RecordType: commoditygroupitem
+mappingSuccessCount: 4246
+mappingFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+insertSuccessCount: 0
+insertFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+updateSuccessCount: 0
+updateFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+cachedEntities: System.Collections.Generic.List`1[System.Collections.Generic.KeyValuePair`2[System.String,System.Int32]]
+totalRecords: 0
+excludedByDate: 0
+totalInserts: 0
+totalUpdates: 0
+Duration: 00:06:11.2782677
+
+Insert Batches pending: 0
+Batches completed 1
+Running update batches
+2021/07/24 03:01:45: Processing Update Batches
+Update On: True
+Update Batches pending: 0
+Update Batches pending: 1
+Update Batches pending: 2
+Update Batches pending: 3
+Update Batches pending: 4
+Update Batches pending: 5
+Update Batches pending: 6
+Update Batches pending: 7
+Update Batches pending: 8
+Update Batches pending: 9
+Update Batches pending: 10
+CRM Supplier Group Items found: 1
+62720 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+1000/0 mapped. 0 failed
+2000/0 mapped. 0 failed
+3000/0 mapped. 0 failed
+4000/0 mapped. 0 failed
+5000/0 mapped. 0 failed
+6000/0 mapped. 0 failed
+7000/0 mapped. 0 failed
+8000/0 mapped. 0 failed
+9000/0 mapped. 0 failed
+10000/0 mapped. 0 failed
+11000/0 mapped. 0 failed
+12000/0 mapped. 0 failed
+13000/0 mapped. 0 failed
+14000/0 mapped. 0 failed
+15000/0 mapped. 0 failed
+16000/0 mapped. 0 failed
+17000/0 mapped. 0 failed
+18000/0 mapped. 0 failed
+19000/0 mapped. 0 failed
+20000/0 mapped. 0 failed
+21000/0 mapped. 0 failed
+22000/0 mapped. 0 failed
+23000/0 mapped. 0 failed
+24000/0 mapped. 0 failed
+25000/0 mapped. 0 failed
+26000/0 mapped. 0 failed
+27000/0 mapped. 0 failed
+28000/0 mapped. 0 failed
+29000/0 mapped. 0 failed
+30000/0 mapped. 0 failed
+31000/0 mapped. 0 failed
+32000/0 mapped. 0 failed
+33000/0 mapped. 0 failed
+34000/0 mapped. 0 failed
+35000/0 mapped. 0 failed
+36000/0 mapped. 0 failed
+37000/0 mapped. 0 failed
+38000/0 mapped. 0 failed
+39000/0 mapped. 0 failed
+40000/0 mapped. 0 failed
+41000/0 mapped. 0 failed
+42000/0 mapped. 0 failed
+43000/0 mapped. 0 failed
+44000/0 mapped. 0 failed
+45000/0 mapped. 0 failed
+46000/0 mapped. 0 failed
+47000/0 mapped. 0 failed
+48000/0 mapped. 0 failed
+49000/0 mapped. 0 failed
+50000/0 mapped. 0 failed
+51000/0 mapped. 0 failed
+52000/0 mapped. 0 failed
+53000/0 mapped. 0 failed
+54000/0 mapped. 0 failed
+55000/0 mapped. 0 failed
+56000/0 mapped. 0 failed
+57000/0 mapped. 0 failed
+58000/0 mapped. 0 failed
+59000/0 mapped. 0 failed
+60000/0 mapped. 0 failed
+61000/0 mapped. 0 failed
+62000/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Batches completed 1
+Running update batches
+2021/07/24 03:01:47: Processing Update Batches
+Update On: True
+Update Batches pending: 0
+Update Batches pending: 1
+Update Batches pending: 2
+Update Batches pending: 3
+Update Batches pending: 4
+Update Batches pending: 5
+Update Batches pending: 6
+Update Batches pending: 7
+Update Batches pending: 8
+Update Batches pending: 9
+Update Batches pending: 10
+Running insert batches
+2021/07/24 03:01:47: Processing Insert Batches
+Insert On: True
+RecordType: commoditygroupitem
+mappingSuccessCount: 129686
+mappingFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+insertSuccessCount: 0
+insertFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+updateSuccessCount: 0
+updateFailures: System.Collections.Generic.List`1[NPA.CSD.Repositories.ErrorResult]
+cachedEntities: System.Collections.Generic.List`1[System.Collections.Generic.KeyValuePair`2[System.String,System.Int32]]
+totalRecords: 0
+excludedByDate: 0
+totalInserts: 0
+totalUpdates: 0
+Duration: 00:06:13.3735173
+
+Insert Batches pending: 0
+Insert Batches pending: 1
+Insert Batches pending: 2
+Insert Batches pending: 3
+Insert Batches pending: 4
+Insert Batches pending: 5
+Insert Batches pending: 6
+Insert Batches pending: 7
+Insert Batches pending: 8
+Insert Batches pending: 9
+Insert Batches pending: 10
+Insert Batches pending: 11
+Insert Batches pending: 12
+Insert Batches pending: 13
+Insert Batches pending: 14
+Insert Batches pending: 15
+Insert Batches pending: 16
+Insert Batches pending: 17
+Insert Batches pending: 18
+Insert Batches pending: 19
+Insert Batches pending: 20
+Insert Batches pending: 21
+Insert Batches pending: 22
+Insert Batches pending: 23
+Insert Batches pending: 24
+Insert Batches pending: 25
+Insert Batches pending: 26
+Insert Batches pending: 27
+Insert Batches pending: 28
+Insert Batches pending: 29
+Insert Batches pending: 30
+Insert Batches pending: 31
+Insert Batches pending: 32
+Insert Batches pending: 33
+Insert Batches pending: 34
+Insert Batches pending: 35
+Insert Batches pending: 36
+Insert Batches pending: 37
+Insert Batches pending: 38
+Insert Batches pending: 39
+Insert Batches pending: 40
+Insert Batches pending: 41
+Insert Batches pending: 42
+Insert Batches pending: 43
+Insert Batches pending: 44
+Insert Batches pending: 45
+Insert Batches pending: 46
+Insert Batches pending: 47
+Insert Batches pending: 48
+Insert Batches pending: 49
+Insert Batches pending: 50
+Insert Batches pending: 51
+Insert Batches pending: 52
+Insert Batches pending: 53
+Insert Batches pending: 54
+Insert Batches pending: 55
+Insert Batches pending: 56
+Insert Batches pending: 57
+Insert Batches pending: 58
+Insert Batches pending: 59
+Insert Batches pending: 60
+Insert Batches pending: 61
+Insert Batches pending: 62
+Batches completed 1
+Batches completed 2
+Batches completed 3

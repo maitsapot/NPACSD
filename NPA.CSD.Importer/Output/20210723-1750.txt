@@ -1,0 +1,376 @@
+STARTING: 2021/07/23 17:26:50
+Creating CRM Connection
+CRM Connection Established
+Initializing Group Items Repository
+2021/07/23 17:26:50
+Flatten enabled: True
+Fetching existing Suppliers
+Suppliers targeted: 303
+Flattend commodities fetched: 79886
+Getting existing supplier commodity groups
+Commodity Groups extracted: 3546981
+Commodity Groups cached: 3546981
+Starting overall batch 303-0
+OverallBatchesDone: 0
+2021/07/23 17:28:58
+Starting overall batch MAAA1089422-302
+Getting CSD Commodity Items For Supplier: MAAA1089422
+CSD Supplier Group Items found: 202
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1089422-302
+OverallBatchesDone: 1
+2021/07/23 17:29:01
+Starting overall batch MAAA1088911-301
+Getting CSD Commodity Items For Supplier: MAAA1088911
+CSD Supplier Group Items found: 355
+Getting CRM Commodity Items For Supplier: f0e9fd73-68c7-eb11-aa38-00155d05812b
+CRM Supplier Group Items found: 1
+355 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Running insert batches
+2021/07/23 17:29:25: Processing Insert Batches
+Insert On: True
+Running update batches
+2021/07/23 17:29:39: Processing Update Batches
+Update On: True
+Ending overall batch MAAA1088911-301
+OverallBatchesDone: 2
+2021/07/23 17:29:39
+Starting overall batch MAAA1087130-300
+Getting CSD Commodity Items For Supplier: MAAA1087130
+CSD Supplier Group Items found: 2247
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1087130-300
+OverallBatchesDone: 3
+2021/07/23 17:29:41
+Starting overall batch MAAA1086445-299
+Getting CSD Commodity Items For Supplier: MAAA1086445
+CSD Supplier Group Items found: 124
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1086445-299
+OverallBatchesDone: 4
+2021/07/23 17:29:42
+Starting overall batch MAAA1086053-298
+Getting CSD Commodity Items For Supplier: MAAA1086053
+CSD Supplier Group Items found: 2671
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1086053-298
+OverallBatchesDone: 5
+2021/07/23 17:29:51
+Starting overall batch MAAA1085776-297
+Getting CSD Commodity Items For Supplier: MAAA1085776
+CSD Supplier Group Items found: 2291
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1085776-297
+OverallBatchesDone: 6
+2021/07/23 17:29:54
+Starting overall batch MAAA1085744-296
+Getting CSD Commodity Items For Supplier: MAAA1085744
+CSD Supplier Group Items found: 3498
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1085744-296
+OverallBatchesDone: 7
+2021/07/23 17:29:56
+Starting overall batch MAAA1085029-295
+Getting CSD Commodity Items For Supplier: MAAA1085029
+CSD Supplier Group Items found: 904
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1085029-295
+OverallBatchesDone: 8
+2021/07/23 17:29:57
+Starting overall batch MAAA1083468-294
+Getting CSD Commodity Items For Supplier: MAAA1083468
+CSD Supplier Group Items found: 55
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1083468-294
+OverallBatchesDone: 9
+2021/07/23 17:29:58
+Starting overall batch MAAA1063871-293
+Getting CSD Commodity Items For Supplier: MAAA1063871
+CSD Supplier Group Items found: 32
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1063871-293
+OverallBatchesDone: 10
+2021/07/23 17:30:00
+Starting overall batch MAAA1063088-292
+Getting CSD Commodity Items For Supplier: MAAA1063088
+CSD Supplier Group Items found: 4888
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1063088-292
+OverallBatchesDone: 11
+2021/07/23 17:30:03
+Starting overall batch MAAA1061791-291
+Getting CSD Commodity Items For Supplier: MAAA1061791
+CSD Supplier Group Items found: 146
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1061791-291
+OverallBatchesDone: 12
+2021/07/23 17:30:05
+Starting overall batch MAAA1061145-290
+Getting CSD Commodity Items For Supplier: MAAA1061145
+CSD Supplier Group Items found: 11121
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1061145-290
+OverallBatchesDone: 13
+2021/07/23 17:30:08
+Starting overall batch MAAA1060965-289
+Getting CSD Commodity Items For Supplier: MAAA1060965
+CSD Supplier Group Items found: 178
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1060965-289
+OverallBatchesDone: 14
+2021/07/23 17:30:09
+Starting overall batch MAAA1059868-288
+Getting CSD Commodity Items For Supplier: MAAA1059868
+CSD Supplier Group Items found: 2354
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1059868-288
+OverallBatchesDone: 15
+2021/07/23 17:30:11
+Starting overall batch MAAA1059249-287
+Getting CSD Commodity Items For Supplier: MAAA1059249
+CSD Supplier Group Items found: 2973
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1059249-287
+OverallBatchesDone: 16
+2021/07/23 17:30:14
+Starting overall batch MAAA1058973-286
+Getting CSD Commodity Items For Supplier: MAAA1058973
+CSD Supplier Group Items found: 12
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1058973-286
+OverallBatchesDone: 17
+2021/07/23 17:30:15
+Starting overall batch MAAA1053726-285
+Getting CSD Commodity Items For Supplier: MAAA1053726
+CSD Supplier Group Items found: 9254
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1053726-285
+OverallBatchesDone: 18
+2021/07/23 17:30:22
+Starting overall batch MAAA1052839-284
+Getting CSD Commodity Items For Supplier: MAAA1052839
+CSD Supplier Group Items found: 3
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1052839-284
+OverallBatchesDone: 19
+2021/07/23 17:30:23
+Starting overall batch MAAA1022780-283
+Getting CSD Commodity Items For Supplier: MAAA1022780
+CSD Supplier Group Items found: 813
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1022780-283
+OverallBatchesDone: 20
+2021/07/23 17:30:26
+Starting overall batch MAAA1022584-282
+Getting CSD Commodity Items For Supplier: MAAA1022584
+CSD Supplier Group Items found: 5202
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1022584-282
+OverallBatchesDone: 21
+2021/07/23 17:30:27
+Starting overall batch MAAA1021029-281
+Getting CSD Commodity Items For Supplier: MAAA1021029
+CSD Supplier Group Items found: 3267
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1021029-281
+OverallBatchesDone: 22
+2021/07/23 17:30:30
+Starting overall batch MAAA1020914-280
+Getting CSD Commodity Items For Supplier: MAAA1020914
+CSD Supplier Group Items found: 186
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1020914-280
+OverallBatchesDone: 23
+2021/07/23 17:30:31
+Starting overall batch MAAA1020280-279
+Getting CSD Commodity Items For Supplier: MAAA1020280
+CSD Supplier Group Items found: 7
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1020280-279
+OverallBatchesDone: 24
+2021/07/23 17:30:32
+Starting overall batch MAAA1016183-278
+Getting CSD Commodity Items For Supplier: MAAA1016183
+CSD Supplier Group Items found: 34663
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1016183-278
+OverallBatchesDone: 25
+2021/07/23 17:30:48
+Starting overall batch MAAA1014425-277
+Getting CSD Commodity Items For Supplier: MAAA1014425
+CSD Supplier Group Items found: 679
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1014425-277
+OverallBatchesDone: 26
+2021/07/23 17:30:50
+Starting overall batch MAAA1012046-276
+Getting CSD Commodity Items For Supplier: MAAA1012046
+CSD Supplier Group Items found: 24
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1012046-276
+OverallBatchesDone: 27
+2021/07/23 17:30:52
+Starting overall batch MAAA1011679-275
+Getting CSD Commodity Items For Supplier: MAAA1011679
+CSD Supplier Group Items found: 52
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1011679-275
+OverallBatchesDone: 28
+2021/07/23 17:30:54
+Starting overall batch MAAA1006837-274
+Getting CSD Commodity Items For Supplier: MAAA1006837
+CSD Supplier Group Items found: 60
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA1006837-274
+OverallBatchesDone: 29
+2021/07/23 17:30:54
+Starting overall batch MAAA0958834-273
+Getting CSD Commodity Items For Supplier: MAAA0958834
+CSD Supplier Group Items found: 82920
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0958834-273
+OverallBatchesDone: 30
+2021/07/23 17:31:02
+Starting overall batch MAAA0954435-272
+Getting CSD Commodity Items For Supplier: MAAA0954435
+CSD Supplier Group Items found: 1167
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0954435-272
+OverallBatchesDone: 31
+2021/07/23 17:31:04
+Starting overall batch MAAA0953442-271
+Getting CSD Commodity Items For Supplier: MAAA0953442
+CSD Supplier Group Items found: 413
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0953442-271
+OverallBatchesDone: 32
+2021/07/23 17:31:08
+Starting overall batch MAAA0952532-270
+Getting CSD Commodity Items For Supplier: MAAA0952532
+CSD Supplier Group Items found: 33396
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0952532-270
+OverallBatchesDone: 33
+2021/07/23 17:31:16
+Starting overall batch MAAA0952016-269
+Getting CSD Commodity Items For Supplier: MAAA0952016
+CSD Supplier Group Items found: 1217
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0952016-269
+OverallBatchesDone: 34
+2021/07/23 17:31:22
+Starting overall batch MAAA0951691-268
+Getting CSD Commodity Items For Supplier: MAAA0951691
+CSD Supplier Group Items found: 136
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0951691-268
+OverallBatchesDone: 35
+2021/07/23 17:31:23
+Starting overall batch MAAA0948908-267
+Getting CSD Commodity Items For Supplier: MAAA0948908
+CSD Supplier Group Items found: 60704
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0948908-267
+OverallBatchesDone: 36
+2021/07/23 17:31:35
+Starting overall batch MAAA0948765-266
+Getting CSD Commodity Items For Supplier: MAAA0948765
+CSD Supplier Group Items found: 3086
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0948765-266
+OverallBatchesDone: 37
+2021/07/23 17:31:39
+Starting overall batch MAAA0948438-265
+Getting CSD Commodity Items For Supplier: MAAA0948438
+CSD Supplier Group Items found: 1431
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0948438-265
+OverallBatchesDone: 38
+2021/07/23 17:31:42
+Starting overall batch MAAA0947603-264
+Getting CSD Commodity Items For Supplier: MAAA0947603
+CSD Supplier Group Items found: 1285
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0947603-264
+OverallBatchesDone: 39
+2021/07/23 17:31:43
+Starting overall batch MAAA0945042-263
+Getting CSD Commodity Items For Supplier: MAAA0945042
+CSD Supplier Group Items found: 39306
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0945042-263
+OverallBatchesDone: 40
+2021/07/23 17:31:51
+Starting overall batch MAAA0941042-262
+Getting CSD Commodity Items For Supplier: MAAA0941042
+CSD Supplier Group Items found: 158
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0941042-262
+OverallBatchesDone: 41
+2021/07/23 17:31:52
+Starting overall batch MAAA0940541-261
+Getting CSD Commodity Items For Supplier: MAAA0940541
+CSD Supplier Group Items found: 84
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0940541-261
+OverallBatchesDone: 42
+2021/07/23 17:31:53
+Starting overall batch MAAA0940519-260
+Getting CSD Commodity Items For Supplier: MAAA0940519
+CSD Supplier Group Items found: 945
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0940519-260
+OverallBatchesDone: 43
+2021/07/23 17:31:55
+Starting overall batch MAAA0940044-259
+Getting CSD Commodity Items For Supplier: MAAA0940044
+CSD Supplier Group Items found: 1851
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0940044-259
+OverallBatchesDone: 44
+2021/07/23 17:32:04
+Starting overall batch MAAA0938997-258
+Getting CSD Commodity Items For Supplier: MAAA0938997
+CSD Supplier Group Items found: 32640
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0938997-258
+OverallBatchesDone: 45
+2021/07/23 17:32:08
+Starting overall batch MAAA0937574-257
+Getting CSD Commodity Items For Supplier: MAAA0937574
+CSD Supplier Group Items found: 1156
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0937574-257
+OverallBatchesDone: 46
+2021/07/23 17:32:11
+Starting overall batch MAAA0935858-256
+Getting CSD Commodity Items For Supplier: MAAA0935858
+CSD Supplier Group Items found: 45222
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0935858-256
+OverallBatchesDone: 47
+2021/07/23 17:32:17
+Starting overall batch MAAA0934923-255
+Getting CSD Commodity Items For Supplier: MAAA0934923
+CSD Supplier Group Items found: 39877
+Matching number between CRM and CSD, skipping record
+Ending overall batch MAAA0934923-255
+OverallBatchesDone: 48
+2021/07/23 17:32:24
+Starting overall batch MAAA0934099-254
+Getting CSD Commodity Items For Supplier: MAAA0934099
+CSD Supplier Group Items found: 615
+Getting CRM Commodity Items For Supplier: 4fac232a-b520-eb11-b6f9-00155d03db14
+CRM Supplier Group Items found: 1
+615 items retrieved
+Mapping to local SupplierCommodityGroupItem objects
+0/0 mapped. 0 failed
+Mapping to CRM Entities
+0/0 mapped. 0 failed
+Running insert batches
+2021/07/23 17:32:54: Processing Insert Batches
+Insert On: True

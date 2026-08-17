@@ -1,0 +1,12 @@
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\NPA.CSD.RawConnector.dll.config
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\NPA.CSD.RawConnector.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\NPA.CSD.RawConnector.pdb
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\EntityFramework.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\EntityFramework.SqlServer.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\EntityFramework.xml
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\bin\Debug\EntityFramework.SqlServer.xml
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\obj\Debug\NPA.CSD.RawConnector.csproj.CoreCompileInputs.cache
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\obj\Debug\NPA.CSD.RawConnector.csproj.CopyComplete
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\obj\Debug\NPA.CSD.RawConnector.dll
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\obj\Debug\NPA.CSD.RawConnector.pdb
+D:\Bitbucket\npa-phase-2-a\NPA.CSD.Importer\NPA.CSD.RawConnector\obj\Debug\NPA.CSD.RawConnector.csproj.AssemblyReference.cache

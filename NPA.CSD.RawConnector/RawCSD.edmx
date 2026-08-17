@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="CSDStgV2_SyncModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <Function Name="uspGetDirectorGroupCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierAddressCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierContactCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierGroupCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierGroupItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierGroupItemsCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="uspGetSupplierOwnershipCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="SupplierNumber" Type="varchar" Mode="In" />
+        </Function>
+        <EntityContainer Name="CSDStgV2_SyncModelStoreContainer" />
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="CSDStgV2_SyncModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="CSDStgV2_SyncEntities" annotation:LazyLoadingEnabled="true" >
+          <FunctionImport Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber" ReturnType="Collection(CSDStgV2_SyncModel.uspGetMDSupplierCommodityGroupItemsBySupplierNumber_Result)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierGroupItems" ReturnType="Collection(CSDStgV2_SyncModel.uspGetSupplierGroupItems_Result)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierGroupItemsCount" ReturnType="Collection(Int32)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierAddressCount" ReturnType="Collection(Int32)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierContactCount" ReturnType="Collection(Int32)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierGroupCount" ReturnType="Collection(Int32)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetSupplierOwnershipCount" ReturnType="Collection(Int32)">
+          <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="uspGetDirectorGroupCount" ReturnType="Collection(Int32)">
+            <Parameter Name="SupplierNumber" Mode="In" Type="String" />
+          </FunctionImport>
+        </EntityContainer>
+        <ComplexType Name="uspGetMDSupplierCommodityGroupItemsBySupplierNumber_Result">
+          <Property Type="String" Name="CommodityGroupIDCodePair" Nullable="false" MaxLength="256" />
+          <Property Type="String" Name="CommodityGroupID" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="UniqueRegistrationReferenceNumber" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="CommodityCode" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="CreatedDate" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="EditDate" Nullable="true" MaxLength="256" />
+          <Property Type="DateTime" Name="LastDateModified" Nullable="true" Precision="16" />
+          <Property Type="Int32" Name="CrmProcessed" Nullable="false" />
+        </ComplexType>
+        <ComplexType Name="uspGetSupplierGroupItems_Result">
+          <Property Type="String" Name="CommodityGroupIDCodePair" Nullable="false" MaxLength="256" />
+          <Property Type="String" Name="CommodityGroupID" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="UniqueRegistrationReferenceNumber" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="CommodityCode" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="CreatedDate" Nullable="true" MaxLength="256" />
+          <Property Type="String" Name="EditDate" Nullable="true" MaxLength="256" />
+          <Property Type="DateTime" Name="LastDateModified" Nullable="true" Precision="16" />
+          <Property Type="Int32" Name="CrmProcessed" Nullable="false" />
+          <Property Type="String" Name="XMLFileName" Nullable="true" MaxLength="50" />
+        </ComplexType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="CSDStgV2_SyncModelStoreContainer" CdmEntityContainer="CSDStgV2_SyncEntities" >
+          <FunctionImportMapping FunctionImportName="uspGetMDSupplierCommodityGroupItemsBySupplierNumber" FunctionName="CSDStgV2_SyncModel.Store.uspGetMDSupplierCommodityGroupItemsBySupplierNumber">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="CSDStgV2_SyncModel.uspGetMDSupplierCommodityGroupItemsBySupplierNumber_Result">
+                <ScalarProperty Name="CommodityGroupIDCodePair" ColumnName="CommodityGroupIDCodePair" />
+                <ScalarProperty Name="CommodityGroupID" ColumnName="CommodityGroupID" />
+                <ScalarProperty Name="UniqueRegistrationReferenceNumber" ColumnName="UniqueRegistrationReferenceNumber" />
+                <ScalarProperty Name="CommodityCode" ColumnName="CommodityCode" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="EditDate" ColumnName="EditDate" />
+                <ScalarProperty Name="LastDateModified" ColumnName="LastDateModified" />
+                <ScalarProperty Name="CrmProcessed" ColumnName="CrmProcessed" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="uspGetSupplierGroupItems" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierGroupItems">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="CSDStgV2_SyncModel.uspGetSupplierGroupItems_Result">
+                <ScalarProperty Name="CommodityGroupIDCodePair" ColumnName="CommodityGroupIDCodePair" />
+                <ScalarProperty Name="CommodityGroupID" ColumnName="CommodityGroupID" />
+                <ScalarProperty Name="UniqueRegistrationReferenceNumber" ColumnName="UniqueRegistrationReferenceNumber" />
+                <ScalarProperty Name="CommodityCode" ColumnName="CommodityCode" />
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="EditDate" ColumnName="EditDate" />
+                <ScalarProperty Name="LastDateModified" ColumnName="LastDateModified" />
+                <ScalarProperty Name="CrmProcessed" ColumnName="CrmProcessed" />
+                <ScalarProperty Name="XMLFileName" ColumnName="XMLFileName" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="uspGetSupplierGroupItemsCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierGroupItemsCount" />
+          <FunctionImportMapping FunctionImportName="uspGetSupplierAddressCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierAddressCount" />
+          <FunctionImportMapping FunctionImportName="uspGetSupplierContactCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierContactCount" />
+          <FunctionImportMapping FunctionImportName="uspGetSupplierGroupCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierGroupCount" />
+          <FunctionImportMapping FunctionImportName="uspGetSupplierOwnershipCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetSupplierOwnershipCount" />
+          <FunctionImportMapping FunctionImportName="uspGetDirectorGroupCount" FunctionName="CSDStgV2_SyncModel.Store.uspGetDirectorGroupCount" />
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

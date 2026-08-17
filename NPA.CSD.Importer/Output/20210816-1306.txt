@@ -1,0 +1,140 @@
+STARTING: 2021/08/16 13:08:06
+Creating CRM Connection
+CRM Connection Established
+Initializing Contact Repository
+2021/08/16 13:08:08
+Start Date: 0001/01/01 00:00:00
+End Date: 2021/08/16 13:08:09
+Id Type Lookups cached
+Fetching existing Suppliers
+Fetching existing supplier contacts
+Fetching Contacts from CSD Database
+1162031 contacts retrieved
+Mapping to local SupplierContact objects
+Mapping to CRM Entities
+0/1162031 mapped. 0 failed
+10000/1162031 mapped. 0 failed
+20000/1162031 mapped. 0 failed
+30000/1162031 mapped. 0 failed
+40000/1162031 mapped. 0 failed
+50000/1162031 mapped. 0 failed
+60000/1162031 mapped. 0 failed
+70000/1162031 mapped. 0 failed
+80000/1162031 mapped. 0 failed
+90000/1162031 mapped. 0 failed
+100000/1162031 mapped. 0 failed
+110000/1162031 mapped. 0 failed
+120000/1162031 mapped. 0 failed
+130000/1162031 mapped. 0 failed
+140000/1162031 mapped. 0 failed
+150000/1162031 mapped. 0 failed
+160000/1162031 mapped. 0 failed
+170000/1162031 mapped. 0 failed
+180000/1162031 mapped. 0 failed
+190000/1162031 mapped. 0 failed
+200000/1162031 mapped. 0 failed
+210000/1162031 mapped. 0 failed
+220000/1162031 mapped. 0 failed
+230000/1162031 mapped. 0 failed
+240000/1162031 mapped. 0 failed
+250000/1162031 mapped. 0 failed
+260000/1162031 mapped. 0 failed
+270000/1162031 mapped. 0 failed
+280000/1162031 mapped. 0 failed
+290000/1162031 mapped. 0 failed
+300000/1162031 mapped. 0 failed
+310000/1162031 mapped. 0 failed
+320000/1162031 mapped. 0 failed
+330000/1162031 mapped. 0 failed
+340000/1162031 mapped. 0 failed
+350000/1162031 mapped. 0 failed
+360000/1162031 mapped. 0 failed
+370000/1162031 mapped. 0 failed
+380000/1162031 mapped. 0 failed
+390000/1162031 mapped. 0 failed
+400000/1162031 mapped. 0 failed
+410000/1162031 mapped. 0 failed
+420000/1162031 mapped. 0 failed
+430000/1162031 mapped. 0 failed
+440000/1162031 mapped. 0 failed
+450000/1162031 mapped. 0 failed
+460000/1162031 mapped. 0 failed
+470000/1162031 mapped. 0 failed
+480000/1162031 mapped. 0 failed
+490000/1162031 mapped. 0 failed
+500000/1162031 mapped. 0 failed
+510000/1162031 mapped. 0 failed
+520000/1162031 mapped. 0 failed
+530000/1162031 mapped. 0 failed
+540000/1162031 mapped. 0 failed
+550000/1162031 mapped. 0 failed
+560000/1162031 mapped. 0 failed
+570000/1162031 mapped. 0 failed
+580000/1162031 mapped. 0 failed
+590000/1162031 mapped. 0 failed
+600000/1162031 mapped. 0 failed
+610000/1162031 mapped. 0 failed
+620000/1162031 mapped. 0 failed
+630000/1162031 mapped. 0 failed
+640000/1162031 mapped. 0 failed
+650000/1162031 mapped. 0 failed
+660000/1162031 mapped. 0 failed
+670000/1162031 mapped. 0 failed
+680000/1162031 mapped. 0 failed
+690000/1162031 mapped. 0 failed
+700000/1162031 mapped. 0 failed
+710000/1162031 mapped. 0 failed
+720000/1162031 mapped. 0 failed
+730000/1162031 mapped. 0 failed
+740000/1162031 mapped. 0 failed
+750000/1162031 mapped. 0 failed
+760000/1162031 mapped. 0 failed
+770000/1162031 mapped. 0 failed
+780000/1162031 mapped. 0 failed
+790000/1162031 mapped. 0 failed
+800000/1162031 mapped. 0 failed
+810000/1162031 mapped. 0 failed
+820000/1162031 mapped. 0 failed
+830000/1162031 mapped. 0 failed
+840000/1162031 mapped. 0 failed
+850000/1162031 mapped. 0 failed
+860000/1162031 mapped. 0 failed
+870000/1162031 mapped. 0 failed
+880000/1162031 mapped. 0 failed
+890000/1162031 mapped. 0 failed
+900000/1162031 mapped. 0 failed
+910000/1162031 mapped. 0 failed
+920000/1162031 mapped. 0 failed
+930000/1162031 mapped. 0 failed
+940000/1162031 mapped. 0 failed
+950000/1162031 mapped. 0 failed
+960000/1162031 mapped. 0 failed
+970000/1162031 mapped. 0 failed
+980000/1162031 mapped. 0 failed
+990000/1162031 mapped. 0 failed
+1000000/1162031 mapped. 0 failed
+1010000/1162031 mapped. 0 failed
+1020000/1162031 mapped. 0 failed
+1030000/1162031 mapped. 0 failed
+1040000/1162031 mapped. 0 failed
+1050000/1162031 mapped. 0 failed
+1060000/1162031 mapped. 0 failed
+1070000/1162031 mapped. 0 failed
+1080000/1162031 mapped. 0 failed
+1090000/1162031 mapped. 0 failed
+1100000/1162031 mapped. 0 failed
+1110000/1162031 mapped. 0 failed
+1120000/1162031 mapped. 0 failed
+1130000/1162031 mapped. 0 failed
+1140000/1162031 mapped. 0 failed
+1150000/1162031 mapped. 0 failed
+1160000/1162031 mapped. 0 failed
+1162031 mapped successfully
+Filtered down to 1162031 using dates
+0 excluded by dates
+1162024 updates
+40 creations
+Running insert batches
+2021/08/16 13:19:01:Insert		0001/0001
+FINISHED
+2021/08/16 13:19:09

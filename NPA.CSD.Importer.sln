@@ -1,0 +1,195 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29409.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Importer", "NPA.CSD.Importer\NPA.CSD.Importer.csproj", "{01CEB078-7C28-4866-9BF1-B6E6985EC52C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{78CD6F9B-0968-4EB4-A06E-F8A2F8CD235D}"
+	ProjectSection(SolutionItems) = preProject
+		generateBindings.ps1 = generateBindings.ps1
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Interfaces", "NPA.CSD.Importer\NPA.CSD.Interfaces\NPA.CSD.Interfaces.csproj", "{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Objects", "NPA.CSD.Importer\NPA.CSD.Objects\NPA.CSD.Objects.csproj", "{DC45953B-5B76-438B-A783-858F30C2AD4D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Repositories", "NPA.CSD.Importer\NPA.CSD.Repositories\NPA.CSD.Repositories.csproj", "{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Tests", "NPA.CSD.Importer\NPA.CSD.Tests\NPA.CSD.Tests.csproj", "{C424280F-6E3B-4387-87DF-02C1599DF630}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Connector", "..\NPA.CSD.Connector\NPA.CSD.Connector.csproj", "{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.XRM.Connector", "..\NPA.XRM.Connector\NPA.XRM.Connector.csproj", "{8CCF69FF-5131-4B1C-A2F9-0E7754260286}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.XRM.EF", "..\NPA.XRM.EF\NPA.XRM.EF.csproj", "{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".nuget", ".nuget", "{6A8A4DD0-03ED-40C9-9B7B-1E2EE39C7505}"
+	ProjectSection(SolutionItems) = preProject
+		.nuget\NuGet.config = .nuget\NuGet.config
+		.nuget\NuGet.targets = .nuget\NuGet.targets
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.XRM.Bindings", "..\NPA.XRM.Bindings\NPA.XRM.Bindings.csproj", "{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SQL", "SQL", "{1FF0C431-59F3-4C51-8246-6BE21D03A666}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "staging", "staging", "{909D69D5-35B6-44F5-A486-C0636092D457}"
+	ProjectSection(SolutionItems) = preProject
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetCommodityClass.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetCommodityClass.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetCommodityFamily.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetCommodityFamily.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetCommoditySegment.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetCommoditySegment.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetContact.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetContact.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetContactDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetContactDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetDirectorDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetDirectorDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDCommodity.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDCommodity.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDOwnershipNonNaturals.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDOwnershipNonNaturals.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplerAccreditation.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplerAccreditation.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroup.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroup.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroupItems.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroupItems.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroups.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetMDSupplierCommodityGroups.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierAccountInformation.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierAccountInformation.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierAddress.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierAddress.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierBankAccountInfo.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierBankAccountInfo.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierDirectorFlagDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierDirectorFlagDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierDirectorFlags.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspGetSupplierDirectorFlags.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\staging\dbo.uspSaveErrorDetail.StoredProcedure.sql = ..\SQL\csdCrmAdapter\staging\dbo.uspSaveErrorDetail.StoredProcedure.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "production", "production", "{F1E3676E-9E6A-48C1-BC93-C60E8057F968}"
+	ProjectSection(SolutionItems) = preProject
+		commodityItemCursor.sql = commodityItemCursor.sql
+		..\SQL\csdCrmAdapter\production\CSDCRMAdapter.Database.sql = ..\SQL\csdCrmAdapter\production\CSDCRMAdapter.Database.sql
+		..\SQL\csdCrmAdapter\production\dbo.CRMUpdateError.Table.sql = ..\SQL\csdCrmAdapter\production\dbo.CRMUpdateError.Table.sql
+		dbo.nvsp_UpdateCommodityGroupItem.sql = dbo.nvsp_UpdateCommodityGroupItem.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetCommodityClass.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetCommodityClass.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetCommodityFamily.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetCommodityFamily.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetCommoditySegment.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetCommoditySegment.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetContactDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetContactDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetDirectorDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetDirectorDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetMDCommodity.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetMDCommodity.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetMDOwnershipNonNaturals.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetMDOwnershipNonNaturals.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplerAccreditation.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplerAccreditation.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplierCommodityGroup.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplierCommodityGroup.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplierCommodityGroupItems.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetMDSupplierCommodityGroupItems.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierAccountInformation.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierAccountInformation.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierAddress.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierAddress.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierBankAccountInfo.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierBankAccountInfo.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierDirectorFlagDetails.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspGetSupplierDirectorFlagDetails.StoredProcedure.sql
+		..\SQL\csdCrmAdapter\production\dbo.uspSaveErrorDetail.StoredProcedure.sql = ..\SQL\csdCrmAdapter\production\dbo.uspSaveErrorDetail.StoredProcedure.sql
+		dbo.uspuspGetMDSupplierCommodityByMerge.sql = dbo.uspuspGetMDSupplierCommodityByMerge.sql
+		SupplierCommodityGroupIndexes.sql = SupplierCommodityGroupIndexes.sql
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Powershell", "Powershell", "{9C97E9BD-E1AF-44F7-9A51-124EEBC637EB}"
+	ProjectSection(SolutionItems) = preProject
+		importerScript.ps1 = importerScript.ps1
+		importerScript_custom.ps1 = importerScript_custom.ps1
+		setInsertOn.ps1 = setInsertOn.ps1
+		setUpdateOn.ps1 = setUpdateOn.ps1
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "maintenance", "maintenance", "{80EC2E64-0B9B-414E-8381-B209E07E424E}"
+	ProjectSection(SolutionItems) = preProject
+		defaultColumns.sql = defaultColumns.sql
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.RawConnector", "NPA.CSD.RawConnector\NPA.CSD.RawConnector.csproj", "{14DE58D1-914B-46DD-9B23-416FED50F710}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Utilities", "NPA.CSD.Utilities\NPA.CSD.Utilities.csproj", "{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPA.CSD.Statistics", "NPA.CSD.Statistics\NPA.CSD.Statistics.csproj", "{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Development|Any CPU = Development|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01CEB078-7C28-4866-9BF1-B6E6985EC52C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDCCAFFC-BAE4-44F0-AE70-6AF6EF054721}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC45953B-5B76-438B-A783-858F30C2AD4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B29FB9F-0869-40B0-9108-BE1EB3FE3BE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C424280F-6E3B-4387-87DF-02C1599DF630}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEEEBA63-0F9B-466B-9208-9378D0C53FF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CCF69FF-5131-4B1C-A2F9-0E7754260286}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DFE60E0-AB99-46EE-A3AE-2B9F51DB4D14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D18AD5D4-E13F-4ED4-BBE5-EAABA8A4125F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14DE58D1-914B-46DD-9B23-416FED50F710}.Release|Any CPU.Build.0 = Release|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{595075EF-BFF3-4ED4-AD3E-67F5C426A7F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Development|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Development|Any CPU.Build.0 = Debug|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D29C78B-3683-4A41-B130-B52EF7AA3A7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{78CD6F9B-0968-4EB4-A06E-F8A2F8CD235D} = {1FF0C431-59F3-4C51-8246-6BE21D03A666}
+		{909D69D5-35B6-44F5-A486-C0636092D457} = {1FF0C431-59F3-4C51-8246-6BE21D03A666}
+		{F1E3676E-9E6A-48C1-BC93-C60E8057F968} = {1FF0C431-59F3-4C51-8246-6BE21D03A666}
+		{80EC2E64-0B9B-414E-8381-B209E07E424E} = {1FF0C431-59F3-4C51-8246-6BE21D03A666}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1FD7D0A-DF82-4F47-A044-40EA144EEE23}
+	EndGlobalSection
+EndGlobal
